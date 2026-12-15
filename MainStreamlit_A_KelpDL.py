@@ -32,7 +32,7 @@ TOP_K = 3
 MAX_CONTEXT_TOKENS = 1500
 HISTORY_TURNS = 3  # berapa giliran chat terakhir yang dikirim ke LLM
 
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"  # bisa diganti lewat secret GEMINI_MODEL
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"  # bisa diganti lewat secret GEMINI_MODEL
 
 # TODO: tempel SYSTEM_PROMPT / prompt template dari notebook kalau berbeda.
 SYSTEM_PROMPT = (
