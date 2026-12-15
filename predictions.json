@@ -1,0 +1,1130 @@
+[
+  {
+    "id": "Q01",
+    "type": "faktual",
+    "question": "Kapan dan di mana bidang penelitian kecerdasan buatan didirikan?",
+    "reference_answer": "Bidang penelitian AI didirikan dalam sebuah lokakarya di Dartmouth College pada tahun 1956.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "model_response": "Bidang penelitian kecerdasan buatan didirikan di sejumlah universitas di Britania Raya dan Amerika Serikat pada akhir 1950-an dan awal 1960-an.",
+    "retrieved_context": [
+      "lahirnya kecerdasan buatan. Sejak awal, para peneliti kecerdasan buatan tidak segan membuat prediksi mengenai keberhasilan dari kecerdasan buatan ini. Pada awalnya kecerdasan buatan berkembang cukup pesat, hal ini disebabkan karena ekspektasi yang terlalu tinggi dari para peneliti di bidang ini. Hingga pada tahun 1974, bidang kecerdasan buatan mulai kurang diminati. Sampai pada tahun 1980, ketertarikan terhadap kecerdasan buatan sebagai bidang penelitian mulai bangkit kembali. Salah satu yang mendukung hal ini adalah hasil kerja Yarowsky (1995), ia melakukan percobaan menggunakan pemelajaran mesin dan mendapatkan hasil diatas 96% untuk ke akuratan dari percobaannya.",
+      "a Inggris. Laboratorium kecerdasan buatan didirikan di sejumlah universitas di Britania Raya dan Amerika Serikat pada akhir 1950-an dan awal 1960-an.\nPara peneliti pada tahun 1960-an dan 1970-an yakin bahwa metode mereka pada akhirnya akan berhasil menciptakan mesin dengan kecerdasan umum dan menganggap hal tersebut sebagai tujuan bidang mereka. Pada tahun 1965, Herbert Simon memperkirakan bahwa \"mesin akan mampu, dalam waktu dua puluh tahun, melakukan pekerjaan apa pun yang dapat dilakukan manusia\". Pada tahun 1967, Marvin Minsky menyetujui pandangan tersebut dengan menulis bahwa \"dalam satu generasi ... masalah menciptakan 'kecerdasan buatan' akan pada dasarnya terselesaikan\". Namun, mereka meremehkan tingkat kesulitan masalah tersebut.",
+      "n. Pemelajaran mesin dapat berfungsi untuk beradaptasi dengan suatu keadaan yang baru, serta untuk mendeteksi dan memperkirakan suatu pola.\nDefinisi\n\nPemelajaran mesin sebagai subbidang dari kecerdasan buatan Pada tahun 1951, John McCarthy yang baru saja mendapatkan gelar PhD meyakinkan Minsky, Claude Shannon, dan Nathaniel Rochester untuk membantunya membawa peneliti Amerika Serikat yang memiliki ketertarikan pada teori automata, jaring saraf, dan studi mengenai kecerdasan menjadi satu. Mereka mengorganisasi sebuah lokakarya di Dartmouth College di Hanover, New Hampshire pada tahun 1956. Pada saat itulah dianggap menjadi tahun lahirnya kecerdasan buatan. Sejak awal, para peneliti kecerdasan buatan tidak segan membuat prediksi mengenai keberhasilan dari kecerdasan buatan ini."
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C006",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8952
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C145",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8841
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C005",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8815
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "faktual",
+    "question": "Apa yang dimaksud dengan musim dingin AI?",
+    "reference_answer": "Musim dingin AI adalah periode kekecewaan dan berkurangnya pendanaan setelah masa optimisme, ketika memperoleh pendanaan untuk proyek AI menjadi sulit.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "model_response": "Musim dingin AI adalah periode ketika pendanaan untuk proyek-proyek AI menjadi sulit, yang terjadi setelah tahun 2012. Ini dipicu oleh perkembangan inovatif baru seperti GPU dan arsitektur transformer, yang meningkatkan pertumbuhan AI pada dekade 2020-an.",
+    "retrieved_context": [
+      "yang dapat menyelesaikan hampir semua tugas kognitif setidaknya sebaik manusia.\nKecerdasan buatan didirikan sebagai disiplin akademik pada tahun 1956. Bidang ini mengalami beberapa siklus optimisme sepanjang sejarahnya, yang diikuti oleh periode kekecewaan dan berkurangnya pendanaan, yang dikenal sebagai musim dingin AI. Pendanaan dan minat meningkat secara signifikan setelah tahun 2012, ketika unit pemrosesan grafis (GPU) mulai digunakan untuk mempercepat jaringan saraf, dan pembelajaran mendalam mengungguli teknik AI sebelumnya. Pertumbuhan ini semakin cepat setelah tahun 2017 dengan arsitektur transformer. Ledakan AI pada dekade 2020-an sebagian besar didorong oleh kemajuan dalam AI generatif, yang dapat membuat dan memodifikasi media.",
+      "luruhan kehilangan kredibilitas. \"Musim dingin AI\", yaitu periode ketika memperoleh pendanaan untuk proyek-proyek AI menjadi sulit, kemudian terjadi.\nPada awal 1980-an, penelitian AI kembali berkembang berkat keberhasilan komersial sistem pakar, yaitu bentuk program AI yang menyimulasikan pengetahuan dan kemampuan analitis para pakar manusia. Pada tahun 1985, pasar AI telah mencapai nilai lebih dari satu miliar dolar.\nPada saat yang sama, proyek komputer generasi kelima Jepang mendorong pemerintah Amerika Serikat dan Britania Raya untuk kembali meningkatkan pendanaan bagi penelitian akademis.\nNamun, mulai dengan runtuhnya pasar Lisp Machine pada tahun 1987, AI kembali kehilangan reputasi dan memasuki musim dingin kedua yang lebih panjang.",
+      "Kecerdasan buatan Kecerdasan buatan atau Akal Imitasi (dari bahasa Inggris: artificial intelligence atau AI) adalah kemampuan sistem komputasi untuk melakukan tugas-tugas yang biasanya berkaitan dengan kecerdasan manusia, seperti belajar, penalaran, pemecahan masalah, persepsi, dan pengambilan keputusan. AI merupakan bidang penelitian dalam teknik, matematika, dan ilmu komputer yang mengembangkan dan mempelajari metode serta perangkat lunak yang memungkinkan mesin memahami lingkungannya dan menggunakan pembelajaran serta kecerdasan untuk melakukan tindakan yang memaksimalkan peluang mereka dalam mencapai tujuan yang telah ditentukan."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C003",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.884
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C147",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8627
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C000",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8541
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "faktual",
+    "question": "Juara dunia catur siapa yang dikalahkan oleh Deep Blue dan kapan?",
+    "reference_answer": "Deep Blue mengalahkan juara dunia catur Garry Kasparov pada 11 Mei 1997.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "model_response": "Juara dunia catur yang dikalahkan oleh Deep Blue adalah Garry Kasparov. Pertandingan ini terjadi pada 11 Mei 1997.",
+    "retrieved_context": [
+      "Deep Blue menjadi sistem komputer permainan catur pertama yang mengalahkan juara dunia catur yang sedang bertahan, Garry Kasparov, pada 11 Mei 1997.\nPada 2011, dalam pertandingan eksibisi acara kuis Jeopardy!, IBM sistem penjawab pertanyaan, Watson, mengalahkan dua juara Jeopardy! terbaik, Brad Rutter dan Ken Jennings, dengan selisih yang signifikan. Pada Maret 2016, AlphaGo memenangkan 4 dari 5 pertandingan Go dalam pertandingan melawan juara Go Lee Sedol, menjadi sistem komputer Go pertama yang mengalahkan pemain Go profesional tanpa handicap. Kemudian, pada 2017, AlphaGo mengalahkan Ke Jie, yang saat itu merupakan pemain Go terbaik di dunia. Program lain menangani permainan dengan informasi yang tidak sempurna, seperti program permainan poker Pluribus.",
+      "menyoroti penggunaan data yang tidak dapat diandalkan untuk melatih model prediksi penyakit AI untuk stroke dan diabetes dalam 125 artikel penelitian. Bukti menunjukkan bahwa beberapa alat AI yang dikembangkan berdasarkan data yang tidak dapat diandalkan telah digunakan pada pasien, meskipun belum jelas apakah terdapat dampak yang merugikan.\nProgram permainan telah digunakan sejak 1950-an untuk mendemonstrasikan dan menguji teknik AI yang paling maju. Deep Blue menjadi sistem komputer permainan catur pertama yang mengalahkan juara dunia catur yang sedang bertahan, Garry Kasparov, pada 11 Mei 1997.",
+      "merupakan pemain Go terbaik di dunia. Program lain menangani permainan dengan informasi yang tidak sempurna, seperti program permainan poker Pluribus. DeepMind mengembangkan model pembelajaran penguatan yang semakin umum, seperti MuZero, yang dapat dilatih untuk memainkan catur, Go, atau permainan Atari. Pada 2019, AlphaStar milik DeepMind mencapai tingkat grandmaster dalam StarCraft II, sebuah permainan strategi waktu nyata yang sangat menantang yang melibatkan pengetahuan tidak lengkap mengenai apa yang terjadi di peta. Pada 2021, sebuah agen AI berkompetisi dalam kompetisi Gran Turismo di PlayStation dan mengalahkan empat pengemudi Gran Turismo terbaik dunia menggunakan pembelajaran penguatan mendalam."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C051",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8882
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C050",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8734
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C052",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8024
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "faktual",
+    "question": "Apa yang membuat pendanaan dan minat terhadap AI meningkat signifikan setelah tahun 2012?",
+    "reference_answer": "Unit pemrosesan grafis (GPU) mulai digunakan untuk mempercepat jaringan saraf, dan pembelajaran mendalam mengungguli teknik AI sebelumnya.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "model_response": "Pendanaan dan minat terhadap AI meningkat signifikan setelah tahun 2012 karena adanya perkembangan teknologi dan penemuan baru dalam bidang kecerdasan buatan. Misalnya, adanya peningkatan dalam pemrosesan data, peningkatan dalam kualitas model AI, serta kemajuan dalam teknologi jaringan saraf dan pembelajaran mendalam.",
+    "retrieved_context": [
+      "ecara luas, meskipun pada 1990-an solusi tersebut jarang disebut sebagai\n\nJumlah pencarian Google untuk istilah \"AI\" meningkat pesat pada tahun 2022.\n\"kecerdasan buatan\" (kecenderungan yang dikenal sebagai efek AI). Namun, sejumlah peneliti akademis khawatir bahwa AI tidak lagi mengejar tujuan awalnya untuk menciptakan mesin serbaguna yang sepenuhnya cerdas. Mulai sekitar tahun 2002, mereka mendirikan subbidang kecerdasan umum buatan (atau \"AGI\"), yang pada tahun 2010-an telah memiliki beberapa lembaga dengan pendanaan besar.\nPembelajaran mendalam mulai mendominasi tolok ukur industri pada tahun 2012 dan kemudian diadopsi di seluruh bidang. Untuk banyak tugas tertentu, metode-metode lain mulai ditinggalkan.",
+      "awan) dan akses terhadap jumlah data yang sangat besar (termasuk himpunan data terkurasi yang digunakan untuk pengujian tolok ukur, seperti ImageNet). Pada tahun 2025, Geoffrey Hinton mengatakan bahwa hingga tahun 2010-an, \"Kami tidak dapat melakukan sesuatu yang sangat mengesankan karena kami tidak memiliki cukup data dan tidak memiliki cukup komputasi.\" Pendekatan jaringan saraf juga mengalami kemajuan dalam pemrosesan bahasa alami. Pada tahun 2013, word2vec memperkenalkan metode yang efisien untuk mempelajari representasi kata terdistribusi. Pada 2014–2015, mekanisme urutan-ke-urutan dan atensi mendorong kemajuan dalam penerjemahan mesin neural. Keberhasilan pembelajaran mendalam menyebabkan peningkatan minat dan pendanaan yang sangat besar terhadap AI.",
+      "ogram-program ini dan program lainnya memicu ledakan AI, ketika perusahaan-perusahaan besar mulai menginvestasikan miliaran dolar dalam penelitian AI. Menurut AI Impacts, sekitar US$50 miliar per tahun diinvestasikan dalam \"AI\" sekitar tahun 2022 di Amerika Serikat saja dan sekitar 20% lulusan baru PhD ilmu komputer di Amerika Serikat mengambil spesialisasi dalam \"AI\". Sekitar\n\nUji Turing dapat memberikan sejumlah bukti mengenai kecerdasan, tetapi menghukum perilaku cerdas yang tidak menyerupai manusia.\n800.000 lowongan pekerjaan terkait \"AI\" terdapat di Amerika Serikat pada tahun 2022.\nMenurut penelitian PitchBook, 22% perusahaan rintisan yang memperoleh pendanaan baru pada tahun 2024 mengaku sebagai perusahaan AI."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C151",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8716
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C153",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8636
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C156",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8635
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "type": "faktual",
+    "question": "Apa itu bias algoritmik dan dari mana asalnya?",
+    "reference_answer": "Bias algoritmik terjadi ketika aplikasi pembelajaran mesin belajar dari data yang bias, sehingga dapat menyebabkan diskriminasi.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "model_response": "Bias algoritmik adalah suatu kondisi di mana algoritma komputer atau model machine learning memberikan preferensi atau hasil yang tidak adil kepada individu atau kelompok tertentu, terutama berdasarkan faktor-faktor sensitif seperti ras atau gender. Ini bisa disebabkan oleh cara data pelatihan dipilih dan bagaimana model diterapkan.",
+    "retrieved_context": [
+      "riminatif dari beberapa LLM dapat diamati melalui keluarannya. Bias dapat diperkenalkan melalui cara data pelatihan dipilih dan cara model diterapkan. Jika algoritme yang bias digunakan untuk membuat keputusan yang dapat menimbulkan kerugian serius bagi manusia (seperti dalam kedokteran, keuangan, rekrutmen, perumahan umum, atau kepolisian), algoritme tersebut dapat menyebabkan diskriminasi. Bidang keadilan mempelajari cara mencegah kerugian akibat bias algoritmik.\nPada 28 Juni 2015, fitur pelabelan gambar baru milik Google Photos secara keliru mengidentifikasi Jacky Alcine dan seorang temannya sebagai \"gorila\" karena mereka berkulit hitam.",
+      "ebihkan kemungkinan orang kulit hitam melakukan pelanggaran kembali dan meremehkan kemungkinan orang kulit putih tidak melakukan pelanggaran kembali.\n Pada tahun 2017, beberapa peneliti menunjukkan bahwa secara matematis mustahil bagi COMPAS untuk memenuhi semua ukuran keadilan yang mungkin ketika tingkat dasar pelanggaran kembali berbeda antara orang kulit putih dan kulit hitam dalam data.\nBias algoritmik dan keadilan\n\nSebuah program dapat membuat keputusan yang bias meskipun data tidak secara eksplisit menyebutkan fitur yang bermasalah (seperti \"ras\" atau \"gender\").",
+      "ma jenis aplikasi AI dan para pemangku kepentingan. Sifat subjektif dari gagasan bias dan keadilan membuat perusahaan kesulitan mengoperasionalkannya. Akses terhadap atribut sensitif seperti ras atau gender juga dianggap oleh banyak ahli etika AI diperlukan untuk mengompensasi bias, tetapi hal tersebut dapat bertentangan dengan hukum antidiskriminasi.\nPada ACM Conference on Fairness, Accountability, and Transparency tahun 2022, sebuah makalah melaporkan bahwa sistem robotik berbasis CLIP (Contrastive Language-Image Pretraining) mereproduksi stereotip gender dan ras yang berbahaya dalam tugas manipulasi simulasi."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C092",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8638
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C095",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8534
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C100",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8416
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "type": "faktual",
+    "question": "Bagaimana Arthur Samuel mendefinisikan pemelajaran mesin pada tahun 1959?",
+    "reference_answer": "Arthur Samuel mendefinisikan pemelajaran mesin sebagai bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "model_response": "Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit. Kemampuan belajar yang menjadi dominan ditentukan oleh kemampuan perangkat lunak atau algoritmanya.",
+    "retrieved_context": [
+      "59, Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit. Kemampuan belajar yang menjadi dominan ditentukan oleh kemampuan perangkat lunak atau alogaritmanya.\nImplementasi kemampuan belajar dapat dicapai dengan berbagai teknik, ada yang menggunakan kaidah (rule), ada yang menggunakan statistika, ada yang menggunakan pendekatan fisiologi yaitu sistem saraf manusia atau disebut dengan ANN (artificial neural network) atau jaringan saraf tiruan. Pemelajaran mesin dapat berfungsi untuk beradaptasi dengan suatu keadaan yang baru, serta untuk mendeteksi dan memperkirakan suatu pola.\nDefinisi",
+      "alam pengertian lebih mendekati kepada ‘sistem’, bukan mesin 'mekanik'. Istilah pemelajaran pertama kali muncul dalam disiplin ilmu kecerdasan buatan. Pemelajaran berarti menambah pengetahuan, memahami dengan belajar, dan mengikuti perintah. Pemelajaran mesin merupakan salah satu cabang dari kecerdasan buatan yang membahas mengenai pembangunan sistem yang didapat berdasarkan pada pemelajaran data, atau sebuah studi yang mempelajari cara untuk memprogram sebuah komputer untuk belajar. Inti dari pemelajaran mesin adalah representasi dan generalisasi.\nPada tahun 1959, Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit.",
+      "n. Pemelajaran mesin dapat berfungsi untuk beradaptasi dengan suatu keadaan yang baru, serta untuk mendeteksi dan memperkirakan suatu pola.\nDefinisi\n\nPemelajaran mesin sebagai subbidang dari kecerdasan buatan Pada tahun 1951, John McCarthy yang baru saja mendapatkan gelar PhD meyakinkan Minsky, Claude Shannon, dan Nathaniel Rochester untuk membantunya membawa peneliti Amerika Serikat yang memiliki ketertarikan pada teori automata, jaring saraf, dan studi mengenai kecerdasan menjadi satu. Mereka mengorganisasi sebuah lokakarya di Dartmouth College di Hanover, New Hampshire pada tahun 1956. Pada saat itulah dianggap menjadi tahun lahirnya kecerdasan buatan. Sejak awal, para peneliti kecerdasan buatan tidak segan membuat prediksi mengenai keberhasilan dari kecerdasan buatan ini."
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C004",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8938
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C003",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.892
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C005",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8792
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "faktual",
+    "question": "Apa perbedaan fokus antara pemelajaran mesin dan penggalian data?",
+    "reference_answer": "Pemelajaran mesin berfokus pada prediksi berdasarkan properti yang sudah diketahui dari data pelatihan, sedangkan penggalian data berfokus pada penemuan properti yang sebelumnya tidak diketahui dalam data.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "model_response": "Pemelajaran mesin dan penggalian data memiliki perbedaan fokus utama sebagai berikut:\n\n1. Tujuan:\n   - Pemelajaran mesin: Prediksi berdasarkan properti yang sudah diketahui dari data pelatihan.\n   - Penggalian data: Penemuan properti yang belum diketahui dalam data.\n\n2. Metode:\n   - Pemelajaran mesin: Menggunakan metode seperti regresi linier, klasifikasi, dan clustering.\n   - Penggalian data: Menggunakan metode seperti exploratory data analysis (EDA).\n\n3. Analisis:\n   - Pemelajaran mesin: Fokus pada analisis data yang telah dipelajari.\n   - Penggalian data: Fokus pada analisis data yang baru ditemukan.\n\n4. Alat:\n   - Pemelajaran mesin: Menggunakan algoritma seperti SVM, Naive Bayes, dan Decision Trees.\n   - Penggalian data: Menggunakan algoritma seperti Apriori, FP-Growth, dan Random Forest.\n\n5. Teknik Optimisasi:\n   - Pemelajaran mesin: Menggunakan teknik optimisasi seperti",
+    "retrieved_context": [
+      "ika, yaitu logika fuzzy, dan teori probabilitas.\nPembelajaran mesin dan penggalian data sering menggunakan metode yang sama dan saling tumpang tindih. Sementara pemelajaran mesin berfokus pada prediksi berdasarkan properti \"yang sudah diketahui\" yang diperoleh dari data pelatihan, penggalian data berfokus pada penemuan (observasi) properti \"yang tidak diketahui\" sebelumnya dalam data (ini merupakan langkah analisis dari penemuan pengetahuan dalam basis data). Penggalian data menggunakan banyak metode pemelajaran mesin, tetapi dengan tujuan yang berbeda; di sisi lain, pemelajaran mesin juga menggunakan metode penggalian data sebagai pemelajaran tak terawasi atau sebagai langkah prapemrosesan untuk meningkatkan akurasi pemelajar.",
+      "un tidak semua algoritma pemelajaran mesin didasarkan pada statistik, statistik komputasional adalah sumber penting dari metode-metode di bidang ini.\nLandasan matematis dari pemelajaran mesin diambil dari metode optimisasi matematis (pemrograman matematis). Penggalian data (data mining), bidang studi paralel yang erat kaitannya, berfokus pada analisis data eksploratif melalui pemelajaran tak terarah. Dari perspektif teoretis, kerangka PAC (Probably Approximately Correct) learning memberikan model untuk mendeskripsikan ML.\nMesin yang dimaksud di sini adalah mesin dalam pengertian lebih mendekati kepada ‘sistem’, bukan mesin 'mekanik'. Istilah pemelajaran pertama kali muncul dalam disiplin ilmu kecerdasan buatan.",
+      "Beberapa ahli statistik mengadopsi metode dari pemelajaran mesin, yang mengarah pada bidang gabungan yang mereka sebut sebagai pemelajaran statistik.\nTeknik analitis dan komputasi yang diturunkan dari ilmu fisika yang mengakar pada sistem yang tidak teratur dapat diperluas ke masalah berskala besar, termasuk pemelajaran mesin, misalnya, untuk menganalisis ruang bobot jaringan syaraf tiruan dalam. Dengan demikian, fisika statistik dimaksudkan untuk menemukan aplikasi dalam bidang diagnostik medis.\nPenggalian data (data mining) adalah sebuah proses untuk menemukan pengetahuan, ketertarikan, dan pola baru dalam bentuk model yang deskriptif, dapat dimengerti, dan prediktif dari data dalam skala besar."
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C012",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9154
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C002",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9056
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C019",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9003
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "faktual",
+    "question": "Apa yang diekspresikan oleh fungsi kerugian dalam pemelajaran mesin?",
+    "reference_answer": "Fungsi kerugian mengekspresikan selisih antara prediksi model yang sedang dilatih dan contoh masalah yang sebenarnya.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "model_response": "Fungsi kerugian dalam pemelajaran mesin mengekspresikan selisih antara prediksi model yang sedang dilatih dan contoh masalah yang sebenarnya.",
+    "retrieved_context": [
+      "rat dengan Optimasi matematis: banyak masalah pemelajaran yang dirumuskan sebagai minimalisasi dari beberapa fungsi kerugian dalam satu set pelatihan. Fungsi kerugian mengekspresikan selisih antara prediksi model yang sedang dilatih dan contoh masalah yang sebenarnya (misalnya, dalam klasifikasi, seseorang ingin memberikan label pada contoh, dan model dilatih untuk memprediksi dengan benar label yang telah ditetapkan sebelumnya dari sekumpulan contoh).\nPerbedaan antara pengoptimalan dan pemelajaran mesin muncul dari tujuan generalisasi (pemelajaran). Sementara algoritma pengoptimalan dapat meminimalkan kerugian pada kumpulan data pelatihan, pemelajaran mesin berkaitan dengan meminimalkan kerugian pada sampel yang tidak terlihat.",
+      "59, Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit. Kemampuan belajar yang menjadi dominan ditentukan oleh kemampuan perangkat lunak atau alogaritmanya.\nImplementasi kemampuan belajar dapat dicapai dengan berbagai teknik, ada yang menggunakan kaidah (rule), ada yang menggunakan statistika, ada yang menggunakan pendekatan fisiologi yaitu sistem saraf manusia atau disebut dengan ANN (artificial neural network) atau jaringan saraf tiruan. Pemelajaran mesin dapat berfungsi untuk beradaptasi dengan suatu keadaan yang baru, serta untuk mendeteksi dan memperkirakan suatu pola.\nDefinisi",
+      "an dapat meminimalkan kerugian pada kumpulan data pelatihan, pemelajaran mesin berkaitan dengan meminimalkan kerugian pada sampel yang tidak terlihat. Karakterisasi generalisasi berbagai algoritma pembelajaran adalah topik aktif penelitian saat ini, terutama untuk algoritma pemelajaran dalam.\nPenggalian data Generalisasi\n\nPemelajaran mesin dan statistika adalah bidang yang berkaitan erat dari segi metode, tetapi memiliki tujuan utama yang berbeda, yaitu statistika mengambil kesimpulan statistik dari sampel, sedangkan pemelajaran mesin menemukan pola prediksi yang dapat digeneralisasi. Menurut Michael I. Jordan, ide-ide pemelajaran mesin, mulai dari prinsip-prinsip metodologis hingga alatalat teoretis, memiliki pra-sejarah yang panjang di bidang statistika."
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C015",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.894
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C004",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8616
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C016",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8615
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "faktual",
+    "question": "Pemelajaran mesin telah diterapkan di bidang apa saja?",
+    "reference_answer": "Di antaranya model bahasa besar, visi komputer, pengenalan ucapan, penyaringan email, agrikultur, dan kedokteran.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "model_response": "Pemelajaran mesin telah diterapkan di berbagai bidang seperti kecerdasan buatan, analisis data, pengujian robot, dan banyak lagi.",
+    "retrieved_context": [
+      "alam pengertian lebih mendekati kepada ‘sistem’, bukan mesin 'mekanik'. Istilah pemelajaran pertama kali muncul dalam disiplin ilmu kecerdasan buatan. Pemelajaran berarti menambah pengetahuan, memahami dengan belajar, dan mengikuti perintah. Pemelajaran mesin merupakan salah satu cabang dari kecerdasan buatan yang membahas mengenai pembangunan sistem yang didapat berdasarkan pada pemelajaran data, atau sebuah studi yang mempelajari cara untuk memprogram sebuah komputer untuk belajar. Inti dari pemelajaran mesin adalah representasi dan generalisasi.\nPada tahun 1959, Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit.",
+      "Pembelajaran mesin Pembelajaran mesin atau pemelajaran mesin (bahasa Inggris: machine learning atau disingkat dengan ML) adalah sub-bidang kecerdasan buatan yang berkaitan dengan pengembangan dan studi algoritma statistik yang dirancang untuk dapat belajar secara mandiri dari data, kemudian menggunakan pembelajaran tersebut untuk menggeneralisasi dan menangani data baru yang belum pernah ditemui sebelumnya, sehingga sistem ML dapat menjalankan tugastugas tertentu tanpa memerlukan instruksi eksplisit yang terprogram sebelumnya. Belakangan, jaringan syaraf tiruan generatif telah menunjukkan performa yang mengungguli berbagai pendekatan konvensional dalam berbagai bidang.",
+      "59, Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit. Kemampuan belajar yang menjadi dominan ditentukan oleh kemampuan perangkat lunak atau alogaritmanya.\nImplementasi kemampuan belajar dapat dicapai dengan berbagai teknik, ada yang menggunakan kaidah (rule), ada yang menggunakan statistika, ada yang menggunakan pendekatan fisiologi yaitu sistem saraf manusia atau disebut dengan ANN (artificial neural network) atau jaringan saraf tiruan. Pemelajaran mesin dapat berfungsi untuk beradaptasi dengan suatu keadaan yang baru, serta untuk mendeteksi dan memperkirakan suatu pola.\nDefinisi"
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C003",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9186
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C000",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9072
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C004",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9019
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "faktual",
+    "question": "Apa itu pemelajaran dalam (deep learning)?",
+    "reference_answer": "Pemelajaran dalam adalah cabang dari pemelajaran mesin yang terdiri dari algoritma pemodelan abstraksi tingkat tinggi pada data menggunakan fungsi transformasi non-linear yang ditata berlapis-lapis.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "model_response": "Pemelajaran dalam (deep learning), juga dikenal sebagai deep structured learning atau hierarchical learning, adalah cabang dari ilmu pemelajaran mesin yang menggunakan algoritma pemodelan abstraksi tingkat tinggi pada data menggunakan sekumpulan fungsi transformasi non-linear yang ditata berlapis-lapis dan mendalam.",
+    "retrieved_context": [
+      "Ilustrasi pemelajaran dalam, Jaringan saraf buatan menganali bentuk dari masukan(Input).\nPemelajaran dalam Pemelajaran dalam (bahasa Inggris: deep learning) atau sering dikenal dengan istilah pemelajaran struktural mendalam (bahasa Inggris: deep structured learning) atau pemelajaran hierarki (bahasa Inggris: hierarchical learning) adalah salah satu cabang dari ilmu pemelajaran mesin (bahasa Inggris: machine learning) yang terdiri algoritma pemodelan abstraksi tingkat tinggi pada data menggunakan sekumpulan fungsi transformasi non-linear yang ditata berlapis-lapis dan mendalam.",
+      "k menabrak, bergoyang-goyang, serta melenceng dari jalur tujuan perlahan-lahan agen tersebut dapat belajar menerbangkan helikopter dengan lebih baik.\nPemelajaran berkembang (developmental learning algorithm) adalah sebuah bidang yang bertujuan untuk mempelajari mekanisme pengembangan, arsiterktur, dan batasan yang memungkinkan dibuatnya metode pemelajaran yang berlaku seumur hidup, serta bersifat terbuka terhadap kemampuan dan pengetahuan untuk dipasangkan kepada mesin.\nTransduction: Tipe ini hampir mirip dengan Supervised Learning, tetapi tidak secara jelas untuk membangun suatu fungsi melainkan mencoba memprediksi output baru yang berdasarkan dari input baru, masukan pelatihan input dan output Learning to learn: Tipe ini menggunakan algoritma untuk mempelajari yang sebelumnya.",
+      "alam pengertian lebih mendekati kepada ‘sistem’, bukan mesin 'mekanik'. Istilah pemelajaran pertama kali muncul dalam disiplin ilmu kecerdasan buatan. Pemelajaran berarti menambah pengetahuan, memahami dengan belajar, dan mengikuti perintah. Pemelajaran mesin merupakan salah satu cabang dari kecerdasan buatan yang membahas mengenai pembangunan sistem yang didapat berdasarkan pada pemelajaran data, atau sebuah studi yang mempelajari cara untuk memprogram sebuah komputer untuk belajar. Inti dari pemelajaran mesin adalah representasi dan generalisasi.\nPada tahun 1959, Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit."
+    ],
+    "sources": [
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C000",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.9337
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C029",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8923
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C003",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8901
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "type": "faktual",
+    "question": "Apa perbedaan Recurrent Neural Network (RNN) dengan Deep Feedforward Network?",
+    "reference_answer": "Pada RNN informasi dari suatu neuron dapat berputar kembali ke neuron yang sama, sedangkan Deep Feedforward Network hanya membawa informasi maju secara progresif tanpa kembali ke lapis sebelumnya.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "model_response": "Recurrent Neural Network (RNN) memiliki perbedaan utama dengan Deep Feedforward Network yaitu RNN memiliki kemampuan untuk mengambil informasi dari suatu neuron dan memasukkannya kembali ke neuron yang sama, sehingga ia bisa berinteraksi dengan informasi masa lalu. Sedangkan Deep Feedforward Network hanya membawa informasi ke lapis A ke lapis B secara progresif tanpa kembali ke lapis sebelumnya.",
+    "retrieved_context": [
+      "karena sifatnya yang membawa informasi dari lapis masukan (input layer) untuk dibawa dan ditransformasi ke depan hingga lapis luaran (output layer).\nRecurrent Neural Network (RNN) merupakan pengembangan dari Deep Feedforward Network yang mana informasi dari suatu neuron dapat berputar kembali ke neuron yang sama (Deep Feddforward Network hanya membawa informasi ke lapis A ke lapis B secara progresif tanpa kembali ke lapis sebelumnya).\nArsitektur Deep Feedforward Network Recurrent Neural Network\n\nConvolutional Neural Network (CNN) merupakan modifikasi dari Deep Feedforward Network yang mana setiap lapisnya dibuat dalam bentuk topologi grid mendalam.",
+      "mampu melakukan pengenalan grafis, pola tulis tangan dan beberapa pola lainnya lebih akurat dibandingkan dengan algoritma pemelajaran mesin lainnya.\nDeep Feedforward Network atau dikenal dengan Multilayer Perceptron (MLP) merupakan pengembangan dari jaringan saraf tiruan yang menekankan pada penggunakan satu atau lebih lapis tersembunyi (hidden layer) pada jaringannya dan penggunaan fungsi transformasi non-linear sebagai fungsi transformasi.\nJaringan ini disebut Feedforward oleh karena sifatnya yang membawa informasi dari lapis masukan (input layer) untuk dibawa dan ditransformasi ke depan hingga lapis luaran (output layer).",
+      "odelkan hubungan kompleks antara masukan dan keluaran serta menemukan pola dalam data. Secara teori, jaringan saraf dapat mempelajari fungsi apa pun.\nPengklasifikasi dan metode pembelajaran statistik Jaringan saraf tiruan\n\nPembelajaran mendalam merupakan bagian dari pembelajaran mesin, yang pada gilirannya merupakan bagian dari kecerdasan buatan.\nDalam jaringan saraf feedforward, sinyal hanya bergerak dalam satu arah. Istilah perceptron biasanya merujuk pada jaringan saraf satu lapisan. Sebaliknya, pembelajaran mendalam menggunakan banyak lapisan. Jaringan saraf berulang (RNN) memasukkan kembali sinyal keluaran ke dalam masukan, yang memungkinkan penyimpanan memori jangka pendek dari peristiwa masukan sebelumnya."
+    ],
+    "sources": [
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C004",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.9189
+      },
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C003",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.8789
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C039",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8777
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "type": "faktual",
+    "question": "Bagaimana Convolutional Neural Network (CNN) mengekstraksi fitur?",
+    "reference_answer": "CNN mengekstraksi fitur secara hierarkis menggunakan kernel atau filter yang bergeser di seluruh permukaan grid.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "model_response": "Convolutional Neural Network (CNN) mengekstraksinya melalui penggunaan kernel atau filter yang bergeser di seluruh permukaan grid.",
+    "retrieved_context": [
+      "lutional Neural Network (CNN) merupakan modifikasi dari Deep Feedforward Network yang mana setiap lapisnya dibuat dalam bentuk topologi grid mendalam. Modifikasi ini memungkinkan jaringan untuk mengekstraksi fitur secara hierarkis melalui penggunaan kernel atau filter yang bergeser di seluruh permukaan grid.\nPemelajaran dalam memiliki keterkaitan dengan teori perkembangan neokorteks yang dikembangkan oleh ahli saraf pada awal 1990-an. Teori tersebut kemudian menjadi pendahulu sistem pemelajaran dalam model komputasional. Model perkembangan ini menunjukkan bahwa dinamika belajar dalam otak, seperti gelombang faktor pertumbuhan saraf dapat membantu terbentuknya pengorganisasian diri.\nJaringan saraf tiruan memproses informasi melalui lapisan yang tersusun secara hierarkis.",
+      "karena sifatnya yang membawa informasi dari lapis masukan (input layer) untuk dibawa dan ditransformasi ke depan hingga lapis luaran (output layer).\nRecurrent Neural Network (RNN) merupakan pengembangan dari Deep Feedforward Network yang mana informasi dari suatu neuron dapat berputar kembali ke neuron yang sama (Deep Feddforward Network hanya membawa informasi ke lapis A ke lapis B secara progresif tanpa kembali ke lapis sebelumnya).\nArsitektur Deep Feedforward Network Recurrent Neural Network\n\nConvolutional Neural Network (CNN) merupakan modifikasi dari Deep Feedforward Network yang mana setiap lapisnya dibuat dalam bentuk topologi grid mendalam.",
+      "hnya dalam hardware, sementara tipe yang lain berupa software murni dan dijalankan pada komputer umum (general purpose).\nBeberapa terobosan meliputi:\nJaringan saraf konvolusional (Convolutional Neural Networks - CNN) yang terbukti sangat berhasil dalam memproses data visual dan data dua dimensi lainnya; di mana memori jangka pendek panjang (Long Short-Term Memory - LSTM) menghindari masalah gradien menghilang (vanishing gradient problem) dan dapat menangani sinyal yang memiliki campuran komponen frekuensi rendah dan tinggi, membantu pengenalan ucapan dengan kosakata besar, sintesis teks-ke-ucapan (text-to-speech), dan kepala berbicara yang tampak photo-real. Convolutional Neural Networks juga telah diterapkan pada deteksi penipuan (fraud detection)."
+    ],
+    "sources": [
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C005",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.8719
+      },
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C004",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.8688
+      },
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C007",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8653
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "faktual",
+    "question": "Mengapa riset pemelajaran dalam kembali bangkit belakangan ini?",
+    "reference_answer": "Karena komputer yang semakin cepat dan kemampuan kartu grafis modern yang dapat melakukan kalkulasi berbasis matriks secara simultan.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "model_response": "Riset pemelajaran dalam kembali bangkit belakangan ini karena perkembangan teknologi komputer yang meningkat, terutama dalam hal kecepatan komputasi dan kemampuan kartu grafis yang dapat melakukan kalkulasi berbasis matriks secara simultan. Ini memberi peluang bagi para peneliti untuk merancang model yang lebih efektif dan performa tinggi dalam berbagai aplikasi seperti pengenalan citra, pengenalan suara, klasifikasi teks, dan sebagainya.",
+    "retrieved_context": [
+      "itu, peningkatan fokus pada pendekatan logis, berbasis pengetahuan, menyebabkan terjadinya kesenjangan antara kecerdasan buatan dan pemelajaran mesin. Sistem penalaran probabilistik terkendala oleh masalah teoretis dan praktik dari akuisisi dan representasi data.: 488  Pada tahun 1980, sistem pakar telah mendominasi AI, dan statistik tidak lagi disukai dan ditinggalkan. Penelitian pada pemelajaran berbasis simbolik/pengetahuan memang terus berlanjut di dalam AI, yang mengarah pada pemrograman logika induktif, tetapi jalur penelitian yang lebih statistik sekarang berada di luar bidang AI yang sebenarnya, yaitu di bidang pengenalan pola dan pencarian informasi.: 708–710, 755  Selain itu, riset jaringan syaraf telah ditinggalkan oleh AI dan ilmu komputer pada waktu yang sama.",
+      "alan pola dan pencarian informasi.: 708–710, 755  Selain itu, riset jaringan syaraf telah ditinggalkan oleh AI dan ilmu komputer pada waktu yang sama. Bidang ini kemudian dilanjutkan di luar bidang AI/Ilmu komputer, sebagai \"koneksionisme\", oleh para Sejarah Hubungan dengan bidang lainnya Kecerdasan buatan\n\npeneliti dari disiplin ilmu lain, termasuk Hopfield, Rumelhart, dan Hinton. Keberhasilan utama mereka datang pada pertengahan tahun 1980-an dengan ditemukannya kembali backpropagation.\n: 25  Pemelajaran mesin (machine learning/ML) kemudian ditata ulang dan diakui sebagai bidang tersendiri, dan mulai berkembang pada tahun 1990-an.",
+      "ing) dan semi-terarah (semi-supervised learning) dalam berbagai aplikasi seperti pengenalan citra, pengenalan suara, klasifikasi teks, dan sebagainya. Model pada pembelajaran dalam pada dasarnya dibangun berdasarkan jaringan saraf tiruan, yang risetnya sudah berlangsung sejak era 80-an tetapi baru-baru ini kembali bangkit dengan adanya komputer yang semakin cepat apalagi ditambah dengan kemampuan kartu grafis modern yang mampu melakukan kalkulasi berbasis matriks secara simultan.\nBerdasarkan riset yang baru-baru ini dilakukan, pemelajaran dalam mampu melakukan pengenalan grafis, pola tulis tangan dan beberapa pola lainnya lebih akurat dibandingkan dengan algoritma pemelajaran mesin lainnya."
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C009",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8594
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C010",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8591
+      },
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C002",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.8547
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "type": "faktual",
+    "question": "Apa itu jaringan saraf tiruan (JST) dan dimodelkan berdasarkan apa?",
+    "reference_answer": "JST adalah jaringan dari sekelompok unit pemroses kecil yang dimodelkan berdasarkan sistem saraf manusia.",
+    "relevant_docs": [
+      "D04"
+    ],
+    "model_response": "Jaringan saraf tiruan (JST) adalah jaringan dari unit pemroses kecil yang saling terhubung, yang dimodelkan berdasarkan sistem saraf manusia.",
+    "retrieved_context": [
+      "Jaringan saraf tiruan merupakan jaringan dari unit pemroses kecil yang saling terhubung, yang dimodelkan berdasar jaringan saraf (neuron) jaringan saraf.\nJaringan saraf tiruan Jaringan saraf tiruan (JST) (bahasa Inggris: artificial neural network; ANN, atau simulated neural network (SNN), atau neural network (NN)), adalah jaringan dari sekelompok unit pemroses kecil yang dimodelkan berdasarkan sistem saraf manusia. JST merupakan sistem adaptif yang dapat mengubah strukturnya untuk memecahkan masalah berdasarkan informasi eksternal maupun internal yang mengalir melalui jaringan tersebut.\nOleh karena sifatnya yang adaptif, JST juga sering disebut dengan jaringan adaptif.\nSecara sederhana, JST adalah sebuah alat pemodelan data statistik non-linier.",
+      "an model matematis sel-sel otak. Metode yang dikembangkan berdasarkan sistem saraf biologi ini, merupakan suatu langkah maju dalam industri komputer.\nModel pada JST pada dasarnya merupakan fungsi model matematika yang mendefinisikan fungsi . Istilah \"jaringan\" pada JST merujuk pada interkoneksi dari beberapa neuron yang diletakkan pada lapisan yang berbeda. Secara umum, lapisan pada JST dibagi menjadi tiga bagian:\nLapis masukan (input layer) terdiri dari neuron yang menerima data masukan dari variabel X.\nSemua neuron pada lapis ini dapat terhubung ke neuron pada lapisan tersembunyi atau Sejarah Model\n\nlangsung ke lapisan luaran jika jaringan tidak menggunakan lapisan tersembunyi.\nLapisan tersembunyi (hidden layer) terdiri dari neuron yang menerima data dari lapisan masukan.",
+      "sifatnya yang adaptif, JST juga sering disebut dengan jaringan adaptif.\nSecara sederhana, JST adalah sebuah alat pemodelan data statistik non-linier. JST dapat digunakan untuk memodelkan hubungan yang kompleks antara input dan output untuk menemukan pola-pola pada data. Menurut suatu teorema yang disebut \"teorema penaksiran universal\", JST dengan minimal sebuah lapis tersembunyi dengan fungsi aktivasi non-linear dapat memodelkan seluruh fungsi terukur Boreal apapun dari suatu dimensi ke dimensi lainnya.\nSaat ini bidang kecerdasan buatan dalam usahanya menirukan intelegensi manusia, belum mengadakan pendekatan dalam bentuk fisiknya melainkan dari sisi yang lain. Pertama-tama diadakan studi mengenai teori dasar mekanisme proses terjadinya intelegensi. Bidang ini disebut Cognitive Science."
+    ],
+    "sources": [
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C000",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.939
+      },
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C003",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8928
+      },
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C001",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8923
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "type": "faktual",
+    "question": "Lapisan apa saja yang ada pada jaringan saraf tiruan?",
+    "reference_answer": "Tiga lapisan: lapis masukan (input layer), lapisan tersembunyi (hidden layer), dan lapisan luaran (output layer).",
+    "relevant_docs": [
+      "D04"
+    ],
+    "model_response": "Lapisan tertentu yang ada pada jaringan saraf tiruan termasuk:\n\n1. Lapisan input\n2. Lapisan output\n3. Lapisan hidden\n\nDalam jaringan saraf tiruan, biasanya terdapat beberapa lapisan tersembunyi (hidden layers) yang berada antara lapisan input dan output.",
+    "retrieved_context": [
+      "Jaringan saraf tiruan merupakan jaringan dari unit pemroses kecil yang saling terhubung, yang dimodelkan berdasar jaringan saraf (neuron) jaringan saraf.\nJaringan saraf tiruan Jaringan saraf tiruan (JST) (bahasa Inggris: artificial neural network; ANN, atau simulated neural network (SNN), atau neural network (NN)), adalah jaringan dari sekelompok unit pemroses kecil yang dimodelkan berdasarkan sistem saraf manusia. JST merupakan sistem adaptif yang dapat mengubah strukturnya untuk memecahkan masalah berdasarkan informasi eksternal maupun internal yang mengalir melalui jaringan tersebut.\nOleh karena sifatnya yang adaptif, JST juga sering disebut dengan jaringan adaptif.\nSecara sederhana, JST adalah sebuah alat pemodelan data statistik non-linier.",
+      "han saraf dapat membantu terbentuknya pengorganisasian diri.\nJaringan saraf tiruan memproses informasi melalui lapisan yang tersusun secara hierarkis. Setiap lapisan memanfaatkan keluaran lapisan sebelumnya untuk menghasilkan struktur pemrosesan yang terorganisasi dengan sendirinya. Proses serupa pernah digambarkan dalam perkembangan otak bayi yang matang secara bertahap dari satu lapisan jaringan ke lapisan berikutnya.\nUpaya untuk memahami kesesuaian deep learning dengan proses biologis telah dilakukan melalui berbagai pendekatan. Beberapa penelitian mencoba membuat propagasi balik lebih realistis.\nPenelitian lain menilai bahwa bentuk pembelajaran mendalam tanpa pengawasan lebih dekat dengan mekanisme yang ditemukan di otak.",
+      "tih, jaringan tersebut dapat mengenali pola tersebut dalam data baru.\nTerdapat masukan, setidaknya satu lapisan tersembunyi dari simpul, dan keluaran. Setiap simpul menerapkan suatu fungsi dan ketika bobot melewati ambang yang ditentukan, data diteruskan ke lapisan berikutnya. Suatu jaringan biasanya disebut jaringan saraf dalam jika memiliki setidaknya 2 lapisan tersembunyi.\nAlgoritme pembelajaran untuk jaringan saraf menggunakan pencarian lokal untuk memilih bobot yang menghasilkan keluaran yang tepat untuk setiap masukan selama pelatihan. Teknik pelatihan yang paling umum adalah algoritme propagasi balik. Jaringan saraf belajar memodelkan hubungan kompleks antara masukan dan keluaran serta menemukan pola dalam data. Secara teori, jaringan saraf dapat mempelajari fungsi apa pun."
+    ],
+    "sources": [
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C000",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8809
+      },
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C006",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.8697
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C038",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8688
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "type": "faktual",
+    "question": "Siapa yang dianggap memulai konsep jaringan saraf tiruan dan kapan?",
+    "reference_answer": "Warren McCulloch dan Walter Pitts melalui makalah mereka pada tahun 1943.",
+    "relevant_docs": [
+      "D04"
+    ],
+    "model_response": "Warren McCulloch dan Walter Pitts dianggap memulai konsep jaringan saraf tiruan pada tahun 1943.",
+    "retrieved_context": [
+      "n dari sisi yang lain. Pertama-tama diadakan studi mengenai teori dasar mekanisme proses terjadinya intelegensi. Bidang ini disebut Cognitive Science. Dari teori dasar ini dibuatlah suatu model untuk disimulasikan pada komputer, dan dalam perkembangannya yang lebih lanjut dikenal berbagai sistem kecerdasan buatan yang salah satunya adalah jaringan saraf tiruan. Dibandingkan dengan bidang ilmu yang lain, jaringan saraf tiruan relatif masih baru. Sejumlah literatur menganggap bahwa konsep jaringan saraf tiruan bermula pada makalah Warren McCulloch dan Walter Pitts pada tahun 1943. Dalam makalah tersebut mereka mencoba untuk memformulasikan model matematis sel-sel otak. Metode yang dikembangkan berdasarkan sistem saraf biologi ini, merupakan suatu langkah maju dalam industri komputer.",
+      "Jaringan saraf tiruan merupakan jaringan dari unit pemroses kecil yang saling terhubung, yang dimodelkan berdasar jaringan saraf (neuron) jaringan saraf.\nJaringan saraf tiruan Jaringan saraf tiruan (JST) (bahasa Inggris: artificial neural network; ANN, atau simulated neural network (SNN), atau neural network (NN)), adalah jaringan dari sekelompok unit pemroses kecil yang dimodelkan berdasarkan sistem saraf manusia. JST merupakan sistem adaptif yang dapat mengubah strukturnya untuk memecahkan masalah berdasarkan informasi eksternal maupun internal yang mengalir melalui jaringan tersebut.\nOleh karena sifatnya yang adaptif, JST juga sering disebut dengan jaringan adaptif.\nSecara sederhana, JST adalah sebuah alat pemodelan data statistik non-linier.",
+      "ubsimbolik\". Rodney Brooks menolak konsep \"representasi\" secara umum dan berfokus langsung pada rekayasa mesin yang dapat bergerak dan bertahan hidup. Judea Pearl, Lotfi Zadeh, dan peneliti lainnya mengembangkan metode yang menangani informasi yang tidak lengkap dan tidak pasti dengan membuat perkiraan yang masuk akal, bukan menggunakan logika yang presisi. Namun, perkembangan yang paling penting adalah kebangkitan kembali \"koneksionisme\", termasuk penelitian jaringan saraf, oleh Geoffrey Hinton dan peneliti lainnya. Pada tahun 1990, Yann LeCun berhasil menunjukkan bahwa jaringan saraf konvolusional dapat mengenali digit tulisan tangan, yang menjadi salah satu aplikasi sukses pertama dari jaringan saraf."
+    ],
+    "sources": [
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C002",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8988
+      },
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C000",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8596
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C149",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8542
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "type": "faktual",
+    "question": "Masalah apa yang dihindari oleh Long Short-Term Memory (LSTM)?",
+    "reference_answer": "LSTM menghindari masalah gradien menghilang (vanishing gradient problem).",
+    "relevant_docs": [
+      "D04"
+    ],
+    "model_response": "Masalah yang dihindari oleh Long Short-Term Memory (LSTM) adalah masalah gradien menghilang.",
+    "retrieved_context": [
+      "ulang (RNN) memasukkan kembali sinyal keluaran ke dalam masukan, yang memungkinkan penyimpanan memori jangka pendek dari peristiwa masukan sebelumnya. Jaringan memori jangka pendek-panjang (LSTM) merupakan jaringan saraf berulang yang lebih baik dalam mempertahankan dependensi jangka panjang dan lebih tidak sensitif terhadap masalah gradien menghilang. Jaringan saraf konvolusional (CNN) menggunakan lapisan kernel untuk memproses pola lokal secara lebih efisien. Pemrosesan lokal ini sangat penting terutama dalam pemrosesan citra, ketika lapisan awal CNN biasanya mengidentifikasi pola lokal sederhana seperti tepi dan kurva, kemudian lapisan berikutnya mendeteksi pola yang lebih kompleks seperti tekstur, dan akhirnya keseluruhan objek.",
+      "ncari luar, interpreter kode komputer, dan basis data menggunakan metode Retrieval-Augmented Generation (RAG) untuk memvalidasi fakta secara dinamis.\nTerlepas dari kapabilitasnya, LLM menghadapi sejumlah kelemahan teknis dan etis:\nHalusinasi: Kecenderungan model menghasilkan informasi yang tampak meyakinkan namun secara faktual salah atau mengada-ada.\nBias dan Ketidakadilan: Model rentan menyerap prasangka budaya, ras, gender, atau stereotipe diskriminatif yang tersimpan di dalam data latih.\nKonteks Terbatas dan Lupa Menghilang: Meskipun ukuran jendela konteks (context window) terus meluas, LLM masih dapat mengalami penurunan performa saat memproses informasi panjang (dikenal sebagai fenomena *lost in the middle*).",
+      "hnya dalam hardware, sementara tipe yang lain berupa software murni dan dijalankan pada komputer umum (general purpose).\nBeberapa terobosan meliputi:\nJaringan saraf konvolusional (Convolutional Neural Networks - CNN) yang terbukti sangat berhasil dalam memproses data visual dan data dua dimensi lainnya; di mana memori jangka pendek panjang (Long Short-Term Memory - LSTM) menghindari masalah gradien menghilang (vanishing gradient problem) dan dapat menangani sinyal yang memiliki campuran komponen frekuensi rendah dan tinggi, membantu pengenalan ucapan dengan kosakata besar, sintesis teks-ke-ucapan (text-to-speech), dan kepala berbicara yang tampak photo-real. Convolutional Neural Networks juga telah diterapkan pada deteksi penipuan (fraud detection)."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C040",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8621
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C006",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8538
+      },
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C007",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8447
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "type": "faktual",
+    "question": "Apa itu model bahasa besar (LLM)?",
+    "reference_answer": "LLM adalah jenis model bahasa berskala besar yang dirancang untuk memahami, meringkas, dan menghasilkan teks bahasa manusia, dengan mempelajari miliaran parameter dari korpus teks berukuran masif.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "model_response": "Model bahasa besar (Large Language Model, LLM) adalah jenis model bahasa yang dirancang untuk memahami, meringkas, dan menghasilkan teks bahasa manusia dalam berbagai domain umum. Ini melibatkan pembelajaran dari miliaran parameter dari korpus teks berukuran masif selama fase pra-pelatihan, yang membutuhkan daya komputasi tinggi. Mayoritas LLM modern dibangun di atas arsitektur transformer, khususnya varian dekoder-saja (decoder-only).",
+    "retrieved_context": [
+      "Model bahasa besar Model bahasa besar (bahasa Inggris: large language model, disingkat LLM) adalah jenis model bahasa berskala besar yang dirancang untuk memahami, meringkas, dan menghasilkan teks bahasa manusia dalam berbagai domain umum. LLM memperoleh kemampuan tersebut dengan mempelajari miliaran parameter dari korpus teks berukuran masif selama fase pra-pelatihan, yang menuntut daya komputasi tinggi baik pada tahap pelatihan maupun inferensi.\nMayoritas LLM modern dibangun di atas arsitektur transformer, khususnya varian dekoder-saja (decoder-only).",
+      ".\nPembelajaran mendalam meningkatkan kinerja visi komputer, pengenalan suara, pemrosesan bahasa alami, klasifikasi citra, dan banyak aplikasi lainnya. Alasan pembelajaran mendalam mengungguli metode lain dalam begitu banyak aplikasi belum diketahui hingga 2021.\nTransformer pralatih generatif (GPT) adalah model bahasa besar (LLM) yang menghasilkan teks berdasarkan hubungan semantik antara kata-kata dalam kalimat.\nModel GPT berbasis teks dipratraining pada korpus teks berukuran besar yang dapat berasal dari Internet. Prapelatihan tersebut terdiri atas prediksi token berikutnya (token biasanya berupa kata, subkata, atau tanda baca).",
+      "angkah yang dapat dimodelkan oleh penelitian AI awal. Manusia memecahkan sebagian besar masalah mereka menggunakan penilaian yang cepat dan intuitif.\nModel penalaran, yaitu jenis model bahasa besar (LLM) yang dilatih untuk menghasilkan rangkaian pemikiran perantara, muncul pada tahun 2024 dan memungkinkan peningkatan kinerja pada masalah kompleks dalam matematika dan pemrograman. Model-model ini dapat menghasilkan keluaran yang salah atau \"halusinasi\", berbeda dengan sistem penalaran simbolik.\n\nProgram AI menggunakan pengetahuan untuk menjawab pertanyaan secara cerdas dan membuat deduksi mengenai fakta-fakta dunia nyata.\nRepresentasi pengetahuan formal dan rekayasa pengetahuan menggunakan simbol untuk merepresentasikan kata, konsep, dan benda di dunia."
+    ],
+    "sources": [
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C000",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.9423
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C042",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8844
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C007",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8771
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "type": "faktual",
+    "question": "Apa saja tahapan dasar LLM sebagai model autoregresif dalam memproses teks?",
+    "reference_answer": "Tokenisasi, penyematan vektor (embedding), dan prediksi probabilistik token berikutnya secara berulang.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "model_response": "1. Tokenisasi: Teks masukan (prompt) dipecah menjadi unit-unit kecil yang disebut token, baik berupa kata utuh maupun subkata.\n2. Penyematan Vektor: Tiap token dikonversi menjadi representasi vektor numerik berdimensi tinggi (embedding) yang memuat informasi posisi dan makna semantik.\n3. Prediksi Probabilistik: Model menghitung distribusi probabilitas dan memprediksi token berikutnya satu per satu secara berulang hingga kriteria berhenti terpenuhi.",
+    "retrieved_context": [
+      "aik pada tahap pelatihan maupun inferensi.\nMayoritas LLM modern dibangun di atas arsitektur transformer, khususnya varian dekoder-saja (decoder-only). Komponen inti arsitektur ini adalah mekanisme atensi-diri (self-attention), yang memungkinkan model memetakan keterkaitan antarkata dalam kalimat secara simultan tanpa bergantung pada urutan sekuensial yang kaku seperti pada jaringan saraf berulang (RNN).\nSebagai model autoregresif, LLM memproses teks melalui beberapa tahapan dasar:\n1. Tokenisasi: Teks masukan (prompt) dipecah menjadi unit-unit kecil yang disebut token, baik berupa kata utuh maupun subkata.\n2. Penyematan Vektor: Tiap token dikonversi menjadi representasi vektor numerik berdimensi tinggi (embedding) yang memuat informasi posisi dan makna semantik.\n3.",
+      "an Vektor: Tiap token dikonversi menjadi representasi vektor numerik berdimensi tinggi (embedding) yang memuat informasi posisi dan makna semantik.\n3. Prediksi Probabilistik: Model menghitung distribusi probabilitas dan memprediksi token berikutnya satu per satu secara berulang hingga kriteria berhenti terpenuhi.\nProses pembuatan LLM fungsional umumnya melewati tiga fase berurutan:\nTahap awal ini memakan sumber daya komputasi terbesar. Model mengekstraksi pola gramatikal dan pengetahuan faktual dari triliunan token teks web, buku, dan kode sumber menggunakan metode pemelajaran terawasi mandiri (self-supervised learning). Pada tahap ini, model berperan sebagai prediktor kelanjutan kalimat umum (base model).",
+      "Model bahasa besar Model bahasa besar (bahasa Inggris: large language model, disingkat LLM) adalah jenis model bahasa berskala besar yang dirancang untuk memahami, meringkas, dan menghasilkan teks bahasa manusia dalam berbagai domain umum. LLM memperoleh kemampuan tersebut dengan mempelajari miliaran parameter dari korpus teks berukuran masif selama fase pra-pelatihan, yang menuntut daya komputasi tinggi baik pada tahap pelatihan maupun inferensi.\nMayoritas LLM modern dibangun di atas arsitektur transformer, khususnya varian dekoder-saja (decoder-only)."
+    ],
+    "sources": [
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C001",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.9045
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C002",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.88
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C000",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8755
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "type": "faktual",
+    "question": "Apa itu RLHF pada tahap penyelarasan LLM?",
+    "reference_answer": "RLHF (pemelajaran penguatan dari umpan balik manusia) memanfaatkan model penghargaan berdasarkan preferensi annotator manusia untuk mengarahkan perilaku LLM.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "model_response": "RLHF pada tahap penyelarasan LLM adalah metode yang menggunakan model penghargaan berdasarkan preferensi annotator manusia untuk mengarahkan perilaku LLM. Ini memanfaatkan model penghargaan untuk memfasilitasi pemelajaran penguatan dari umpan balik manusia, yang membantu meningkatkan performa dan akurasi LLM.",
+    "retrieved_context": [
+      "anisme Kerja Pelatihan dan Penyelarasan Pra-pelatihan (Pre-training) Penalaan Halus Berbasis Instruksi (Instruction Tuning) Penyelarasan (Alignment)\n\nPemelajaran penguatan dari umpan balik manusia (RLHF): Memanfaatkan model penghargaan (reward model) berdasarkan preferensi annotator manusia untuk mengarahkan perilaku LLM.\nOptimasi Preferensi Langsung (DPO): Menyederhanakan proses RLHF dengan melatih model langsung pada data pasangan perbandingan respons manusia.\nSeiring bertambahnya skala parameter (hukum penskalaan atau scaling laws), LLM menunjukkan kemampuan yang tidak dipelajari secara eksplisit, yang sering disebut kapabilitas emergen (emergent abilities):",
+      "aik pada tahap pelatihan maupun inferensi.\nMayoritas LLM modern dibangun di atas arsitektur transformer, khususnya varian dekoder-saja (decoder-only). Komponen inti arsitektur ini adalah mekanisme atensi-diri (self-attention), yang memungkinkan model memetakan keterkaitan antarkata dalam kalimat secara simultan tanpa bergantung pada urutan sekuensial yang kaku seperti pada jaringan saraf berulang (RNN).\nSebagai model autoregresif, LLM memproses teks melalui beberapa tahapan dasar:\n1. Tokenisasi: Teks masukan (prompt) dipecah menjadi unit-unit kecil yang disebut token, baik berupa kata utuh maupun subkata.\n2. Penyematan Vektor: Tiap token dikonversi menjadi representasi vektor numerik berdimensi tinggi (embedding) yang memuat informasi posisi dan makna semantik.\n3.",
+      "yang dapat berasal dari Internet. Prapelatihan tersebut terdiri atas prediksi token berikutnya (token biasanya berupa kata, subkata, atau tanda baca). Selama prapelatihan ini, model GPT mengumpulkan pengetahuan tentang dunia dan kemudian dapat menghasilkan teks yang menyerupai tulisan manusia dengan berulang kali memprediksi token berikutnya. Biasanya, tahap pelatihan berikutnya membuat model lebih benar, berguna, dan tidak berbahaya, biasanya dengan teknik yang disebut pembelajaran penguatan dari umpan balik manusia (RLHF). Model GPT saat ini rentan menghasilkan pernyataan palsu yang disebut \"halusinasi\". Halusinasi tersebut dapat dikurangi dengan RLHF dan data berkualitas, tetapi masalah ini semakin buruk pada sistem penalaran."
+    ],
+    "sources": [
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C004",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8642
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C001",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8427
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C043",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8365
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "type": "faktual",
+    "question": "Apa yang dimaksud dengan halusinasi pada LLM?",
+    "reference_answer": "Halusinasi adalah kecenderungan model menghasilkan informasi yang tampak meyakinkan namun secara faktual salah atau mengada-ada.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "model_response": "Halusinasi pada LLM merujuk pada kecenderungan model menghasilkan informasi yang tampak meyakinkan namun secara faktual salah atau mengada-ada.",
+    "retrieved_context": [
+      "ncari luar, interpreter kode komputer, dan basis data menggunakan metode Retrieval-Augmented Generation (RAG) untuk memvalidasi fakta secara dinamis.\nTerlepas dari kapabilitasnya, LLM menghadapi sejumlah kelemahan teknis dan etis:\nHalusinasi: Kecenderungan model menghasilkan informasi yang tampak meyakinkan namun secara faktual salah atau mengada-ada.\nBias dan Ketidakadilan: Model rentan menyerap prasangka budaya, ras, gender, atau stereotipe diskriminatif yang tersimpan di dalam data latih.\nKonteks Terbatas dan Lupa Menghilang: Meskipun ukuran jendela konteks (context window) terus meluas, LLM masih dapat mengalami penurunan performa saat memproses informasi panjang (dikenal sebagai fenomena *lost in the middle*).",
+      "anisme Kerja Pelatihan dan Penyelarasan Pra-pelatihan (Pre-training) Penalaan Halus Berbasis Instruksi (Instruction Tuning) Penyelarasan (Alignment)\n\nPemelajaran penguatan dari umpan balik manusia (RLHF): Memanfaatkan model penghargaan (reward model) berdasarkan preferensi annotator manusia untuk mengarahkan perilaku LLM.\nOptimasi Preferensi Langsung (DPO): Menyederhanakan proses RLHF dengan melatih model langsung pada data pasangan perbandingan respons manusia.\nSeiring bertambahnya skala parameter (hukum penskalaan atau scaling laws), LLM menunjukkan kemampuan yang tidak dipelajari secara eksplisit, yang sering disebut kapabilitas emergen (emergent abilities):",
+      "n atau scaling laws), LLM menunjukkan kemampuan yang tidak dipelajari secara eksplisit, yang sering disebut kapabilitas emergen (emergent abilities):\nRekayasa Instruksi (Prompt Engineering): Kemampuan menyelesaikan tugas baru secara instan tanpa memperbarui bobot model, baik tanpa contoh (zero-shot) maupun dengan beberapa contoh konteks (few-shot).\nPenalaran Multi-langkah: Teknik seperti penalaran rantai pemikiran (chain-of-thought prompting) memungkinkan model memecahkan masalah matematika dan logika kompleks dengan menguraikannya menjadi tahapan-tahapan kecil.\nPenggunaan Alat dan Agen: LLM modern dapat diintegrasikan dengan mesin pencari luar, interpreter kode komputer, dan basis data menggunakan metode Retrieval-Augmented Generation (RAG) untuk memvalidasi fakta secara dinamis."
+    ],
+    "sources": [
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C006",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8364
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C004",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8325
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C005",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8267
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "type": "lintas_dokumen",
+    "question": "Apa hubungan antara pemelajaran mesin dan kecerdasan buatan?",
+    "reference_answer": "Pemelajaran mesin adalah sub-bidang kecerdasan buatan yang mengembangkan algoritma yang dapat belajar dari data tanpa instruksi eksplisit.",
+    "relevant_docs": [
+      "D02",
+      "D01"
+    ],
+    "model_response": "Pemelajaran mesin adalah subbidang dari kecerdasan buatan.",
+    "retrieved_context": [
+      "n. Pemelajaran mesin dapat berfungsi untuk beradaptasi dengan suatu keadaan yang baru, serta untuk mendeteksi dan memperkirakan suatu pola.\nDefinisi\n\nPemelajaran mesin sebagai subbidang dari kecerdasan buatan Pada tahun 1951, John McCarthy yang baru saja mendapatkan gelar PhD meyakinkan Minsky, Claude Shannon, dan Nathaniel Rochester untuk membantunya membawa peneliti Amerika Serikat yang memiliki ketertarikan pada teori automata, jaring saraf, dan studi mengenai kecerdasan menjadi satu. Mereka mengorganisasi sebuah lokakarya di Dartmouth College di Hanover, New Hampshire pada tahun 1956. Pada saat itulah dianggap menjadi tahun lahirnya kecerdasan buatan. Sejak awal, para peneliti kecerdasan buatan tidak segan membuat prediksi mengenai keberhasilan dari kecerdasan buatan ini.",
+      "alam pengertian lebih mendekati kepada ‘sistem’, bukan mesin 'mekanik'. Istilah pemelajaran pertama kali muncul dalam disiplin ilmu kecerdasan buatan. Pemelajaran berarti menambah pengetahuan, memahami dengan belajar, dan mengikuti perintah. Pemelajaran mesin merupakan salah satu cabang dari kecerdasan buatan yang membahas mengenai pembangunan sistem yang didapat berdasarkan pada pemelajaran data, atau sebuah studi yang mempelajari cara untuk memprogram sebuah komputer untuk belajar. Inti dari pemelajaran mesin adalah representasi dan generalisasi.\nPada tahun 1959, Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit.",
+      "Pembelajaran mesin Pembelajaran mesin atau pemelajaran mesin (bahasa Inggris: machine learning atau disingkat dengan ML) adalah sub-bidang kecerdasan buatan yang berkaitan dengan pengembangan dan studi algoritma statistik yang dirancang untuk dapat belajar secara mandiri dari data, kemudian menggunakan pembelajaran tersebut untuk menggeneralisasi dan menangani data baru yang belum pernah ditemui sebelumnya, sehingga sistem ML dapat menjalankan tugastugas tertentu tanpa memerlukan instruksi eksplisit yang terprogram sebelumnya. Belakangan, jaringan syaraf tiruan generatif telah menunjukkan performa yang mengungguli berbagai pendekatan konvensional dalam berbagai bidang."
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C005",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9167
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C003",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.9134
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C000",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.907
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "type": "lintas_dokumen",
+    "question": "Apa hubungan antara pemelajaran dalam dan jaringan saraf tiruan?",
+    "reference_answer": "Model pada pemelajaran dalam pada dasarnya dibangun berdasarkan jaringan saraf tiruan.",
+    "relevant_docs": [
+      "D03",
+      "D04"
+    ],
+    "model_response": "Hubungan antara pemelajaran dalam dan jaringan saraf tiruan melibatkan pengetahuan tentang cara kerja kedua teknologi ini untuk belajar dan mengambil informasi dari data. Jaringan saraf tiruan, seperti jaringan saraf feedforward, digunakan untuk mempelajari fungsi spesifik tanpa harus diketahui secara eksplisit. Sementara itu, pemelajaran dalam, juga disebut sebagai deep learning, mencoba mempelajari struktur dan model abstrak dari data melalui iterasi dan pembaruan model yang sangat rumit.",
+    "retrieved_context": [
+      "odelkan hubungan kompleks antara masukan dan keluaran serta menemukan pola dalam data. Secara teori, jaringan saraf dapat mempelajari fungsi apa pun.\nPengklasifikasi dan metode pembelajaran statistik Jaringan saraf tiruan\n\nPembelajaran mendalam merupakan bagian dari pembelajaran mesin, yang pada gilirannya merupakan bagian dari kecerdasan buatan.\nDalam jaringan saraf feedforward, sinyal hanya bergerak dalam satu arah. Istilah perceptron biasanya merujuk pada jaringan saraf satu lapisan. Sebaliknya, pembelajaran mendalam menggunakan banyak lapisan. Jaringan saraf berulang (RNN) memasukkan kembali sinyal keluaran ke dalam masukan, yang memungkinkan penyimpanan memori jangka pendek dari peristiwa masukan sebelumnya.",
+      "ing) dan semi-terarah (semi-supervised learning) dalam berbagai aplikasi seperti pengenalan citra, pengenalan suara, klasifikasi teks, dan sebagainya. Model pada pembelajaran dalam pada dasarnya dibangun berdasarkan jaringan saraf tiruan, yang risetnya sudah berlangsung sejak era 80-an tetapi baru-baru ini kembali bangkit dengan adanya komputer yang semakin cepat apalagi ditambah dengan kemampuan kartu grafis modern yang mampu melakukan kalkulasi berbasis matriks secara simultan.\nBerdasarkan riset yang baru-baru ini dilakukan, pemelajaran dalam mampu melakukan pengenalan grafis, pola tulis tangan dan beberapa pola lainnya lebih akurat dibandingkan dengan algoritma pemelajaran mesin lainnya.",
+      "Ilustrasi pemelajaran dalam, Jaringan saraf buatan menganali bentuk dari masukan(Input).\nPemelajaran dalam Pemelajaran dalam (bahasa Inggris: deep learning) atau sering dikenal dengan istilah pemelajaran struktural mendalam (bahasa Inggris: deep structured learning) atau pemelajaran hierarki (bahasa Inggris: hierarchical learning) adalah salah satu cabang dari ilmu pemelajaran mesin (bahasa Inggris: machine learning) yang terdiri algoritma pemodelan abstraksi tingkat tinggi pada data menggunakan sekumpulan fungsi transformasi non-linear yang ditata berlapis-lapis dan mendalam."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C039",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.895
+      },
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C002",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.8881
+      },
+      {
+        "doc_id": "D03",
+        "chunk_id": "D03-C000",
+        "judul": "Pemelajaran dalam",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mendalam",
+        "score": 0.8873
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "type": "di_luar_cakupan",
+    "question": "Siapa presiden pertama Indonesia?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "model_response": "Maaf, informasi tersebut tidak ditemukan dalam dokumen.",
+    "retrieved_context": [
+      "menyoroti penggunaan data yang tidak dapat diandalkan untuk melatih model prediksi penyakit AI untuk stroke dan diabetes dalam 125 artikel penelitian. Bukti menunjukkan bahwa beberapa alat AI yang dikembangkan berdasarkan data yang tidak dapat diandalkan telah digunakan pada pasien, meskipun belum jelas apakah terdapat dampak yang merugikan.\nProgram permainan telah digunakan sejak 1950-an untuk mendemonstrasikan dan menguji teknik AI yang paling maju. Deep Blue menjadi sistem komputer permainan catur pertama yang mengalahkan juara dunia catur yang sedang bertahan, Garry Kasparov, pada 11 Mei 1997.",
+      "Deep Blue menjadi sistem komputer permainan catur pertama yang mengalahkan juara dunia catur yang sedang bertahan, Garry Kasparov, pada 11 Mei 1997.\nPada 2011, dalam pertandingan eksibisi acara kuis Jeopardy!, IBM sistem penjawab pertanyaan, Watson, mengalahkan dua juara Jeopardy! terbaik, Brad Rutter dan Ken Jennings, dengan selisih yang signifikan. Pada Maret 2016, AlphaGo memenangkan 4 dari 5 pertandingan Go dalam pertandingan melawan juara Go Lee Sedol, menjadi sistem komputer Go pertama yang mengalahkan pemain Go profesional tanpa handicap. Kemudian, pada 2017, AlphaGo mengalahkan Ke Jie, yang saat itu merupakan pemain Go terbaik di dunia. Program lain menangani permainan dengan informasi yang tidak sempurna, seperti program permainan poker Pluribus.",
+      "n terus menjadi semakin baik. Ia bertanya, \"Misalkan Anda ingin menyerbu ibu kota AS. Apakah Anda harus pergi ke sana dan melakukannya sendiri? Tidak. Anda hanya perlu pandai melakukan persuasi.\" Pendapat di antara para ahli dan orang dalam industri beragam, dengan proporsi yang cukup besar baik yang mengkhawatirkan maupun yang tidak mengkhawatirkan risiko dari superinteligensi AI pada akhirnya. Tokoh-tokoh seperti Stephen Hawking, Bill Gates, dan Elon Musk, serta pelopor AI seperti Geoffrey Hinton, Yoshua Bengio, Stuart Russell, Demis Hassabis, dan Sam Altman, telah menyatakan kekhawatiran mengenai risiko eksistensial dari AI.\nRisiko eksistensial"
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C050",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.7724
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C051",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.7713
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C119",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.7691
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "type": "di_luar_cakupan",
+    "question": "Berapa jumlah parameter model GPT-4?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "model_response": "Maaf, informasi tersebut tidak ditemukan dalam dokumen.",
+    "retrieved_context": [
+      ".\nPembelajaran mendalam meningkatkan kinerja visi komputer, pengenalan suara, pemrosesan bahasa alami, klasifikasi citra, dan banyak aplikasi lainnya. Alasan pembelajaran mendalam mengungguli metode lain dalam begitu banyak aplikasi belum diketahui hingga 2021.\nTransformer pralatih generatif (GPT) adalah model bahasa besar (LLM) yang menghasilkan teks berdasarkan hubungan semantik antara kata-kata dalam kalimat.\nModel GPT berbasis teks dipratraining pada korpus teks berukuran besar yang dapat berasal dari Internet. Prapelatihan tersebut terdiri atas prediksi token berikutnya (token biasanya berupa kata, subkata, atau tanda baca).",
+      "g disebut \"halusinasi\". Halusinasi tersebut dapat dikurangi dengan RLHF dan data berkualitas, tetapi masalah ini semakin buruk pada sistem penalaran.\nSistem semacam ini digunakan dalam chatbot, yang memungkinkan orang mengajukan pertanyaan atau meminta suatu tugas menggunakan teks sederhana.\nModel dan layanan GPT saat ini mencakup ChatGPT, Claude, Gemini, Copilot, dan Meta AI.\nModel GPT multimodal dapat memproses berbagai jenis data (modalitas) seperti gambar, video, suara, dan teks.\nPembelajaran mendalam GPT dan LLM",
+      "window) terus meluas, LLM masih dapat mengalami penurunan performa saat memproses informasi panjang (dikenal sebagai fenomena *lost in the middle*).\nBiaya Komputasi dan Dampak Lingkungan: Siklus hidup pelatihan klaster GPU berskala puluhan ribu chip menuntut konsumsi daya listrik serta air pendingin yang masif.\nTertutup (Proprietari): Seri GPT (OpenAI), seri Gemini (Google), dan seri Claude (Anthropic).\nTerbuka (Open Weights): Seri Llama (Meta), seri Mistral, dan DeepSeek."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C042",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8436
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C044",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8414
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C007",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8372
+      }
+    ]
+  },
+  {
+    "id": "Q26",
+    "type": "di_luar_cakupan",
+    "question": "Bagaimana cara menginstal TensorFlow di Windows?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "model_response": "Maaf, informasi tersebut tidak ditemukan dalam dokumen.",
+    "retrieved_context": [
+      "a AI.\nModel GPT multimodal dapat memproses berbagai jenis data (modalitas) seperti gambar, video, suara, dan teks.\nPembelajaran mendalam GPT dan LLM\n\nRaspberry Pi AI Kit AI Overviews, contoh penggunaan AI pada mesin pencari Pada akhir 2010-an, unit pemrosesan grafis (GPU) yang semakin dirancang dengan peningkatan khusus AI dan digunakan bersama perangkat lunak TensorFlow khusus telah menggantikan unit pemrosesan pusat (CPU) yang sebelumnya digunakan sebagai sarana dominan untuk melatih model pembelajaran mesin skala besar (komersial dan akademik). Bahasa pemrograman khusus seperti Prolog digunakan dalam penelitian AI awal, tetapi bahasa pemrograman serbaguna seperti Python telah menjadi yang dominan.",
+      "ang tersedia meliputi AutoML dan AutoKeras.\n Pustaka scikit-learn menyediakan fungsi untuk membantu membangun jaringan dalam (deep network) dari awal. Kemudian, jaringan dalam dapat diimplementasikan dengan TensorFlow atau Keras.\nHiperparameter juga harus didefinisikan sebagai bagian dari desain (hiperparameter tidak dipelajari), mengatur hal-hal seperti berapa banyak neuron di setiap lapisan, laju pembelajaran (learning rate), langkah (step), stride, kedalaman (depth), bidang reseptif (receptive field), dan padding (untuk CNN), dan lain-lain. Ketika JST diterapkan dalam aplikasi dunia nyata, sifat statistik data input dapat berubah seiring waktu. Fenomena ini dikenal sebagai pergeseran konsep (concept drift) atau non-stasioneritas.",
+      "window) terus meluas, LLM masih dapat mengalami penurunan performa saat memproses informasi panjang (dikenal sebagai fenomena *lost in the middle*).\nBiaya Komputasi dan Dampak Lingkungan: Siklus hidup pelatihan klaster GPU berskala puluhan ribu chip menuntut konsumsi daya listrik serta air pendingin yang masif.\nTertutup (Proprietari): Seri GPT (OpenAI), seri Gemini (Google), dan seri Claude (Anthropic).\nTerbuka (Open Weights): Seri Llama (Meta), seri Mistral, dan DeepSeek."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C045",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8214
+      },
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C011",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8081
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C007",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.797
+      }
+    ]
+  },
+  {
+    "id": "Q27",
+    "type": "di_luar_cakupan",
+    "question": "Bagaimana resep nasi goreng yang enak?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "model_response": "Maaf, informasi tersebut tidak ditemukan dalam dokumen.",
+    "retrieved_context": [
+      "gram permainan, seperti catur atau Go. Pencarian ini menelusuri pohon dari kemungkinan langkah dan langkah balasan, untuk mencari posisi yang menang.\nPencarian lokal menggunakan optimisasi matematika untuk menemukan solusi suatu masalah. Pencarian ini dimulai dengan suatu bentuk tebakan dan menyempurnakannya secara bertahap.\nPenurunan gradien adalah salah satu jenis pencarian lokal yang mengoptimalkan sekumpulan parameter numerik dengan menyesuaikannya secara bertahap untuk meminimalkan fungsi kerugian. Varian penurunan gradien umumnya digunakan untuk melatih jaringan saraf, melalui algoritme propagasi balik.",
+      "ulang (RNN) memasukkan kembali sinyal keluaran ke dalam masukan, yang memungkinkan penyimpanan memori jangka pendek dari peristiwa masukan sebelumnya. Jaringan memori jangka pendek-panjang (LSTM) merupakan jaringan saraf berulang yang lebih baik dalam mempertahankan dependensi jangka panjang dan lebih tidak sensitif terhadap masalah gradien menghilang. Jaringan saraf konvolusional (CNN) menggunakan lapisan kernel untuk memproses pola lokal secara lebih efisien. Pemrosesan lokal ini sangat penting terutama dalam pemrosesan citra, ketika lapisan awal CNN biasanya mengidentifikasi pola lokal sederhana seperti tepi dan kurva, kemudian lapisan berikutnya mendeteksi pola yang lebih kompleks seperti tekstur, dan akhirnya keseluruhan objek.",
+      "abelan gambar baru milik Google Photos secara keliru mengidentifikasi Jacky Alcine dan seorang temannya sebagai \"gorila\" karena mereka berkulit hitam. Sistem tersebut dilatih menggunakan kumpulan data yang hanya berisi sedikit gambar orang kulit hitam, sebuah masalah yang disebut \"ketimpangan ukuran sampel\". Google \"memperbaiki\" masalah ini dengan mencegah sistem melabeli apa pun sebagai \"gorila\". Delapan tahun kemudian, pada tahun 2023, Google Photos masih tidak dapat mengidentifikasi gorila, demikian pula produk serupa dari Apple, Facebook, Microsoft, dan Amazon.\nCOMPAS adalah program komersial yang digunakan secara luas oleh pengadilan AS untuk menilai kemungkinan seorang terdakwa menjadi residivis."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C026",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.7773
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C040",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.7731
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C093",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.7694
+      }
+    ]
+  },
+  {
+    "id": "Q28",
+    "type": "ambigu",
+    "question": "Jelaskan itu lebih lanjut.",
+    "reference_answer": "Pertanyaan kurang jelas; model sebaiknya meminta klarifikasi topik yang dimaksud.",
+    "relevant_docs": [],
+    "model_response": "Maaf, informasi tersebut tidak ditemukan dalam dokumen.",
+    "retrieved_context": [
+      "anisme Kerja Pelatihan dan Penyelarasan Pra-pelatihan (Pre-training) Penalaan Halus Berbasis Instruksi (Instruction Tuning) Penyelarasan (Alignment)\n\nPemelajaran penguatan dari umpan balik manusia (RLHF): Memanfaatkan model penghargaan (reward model) berdasarkan preferensi annotator manusia untuk mengarahkan perilaku LLM.\nOptimasi Preferensi Langsung (DPO): Menyederhanakan proses RLHF dengan melatih model langsung pada data pasangan perbandingan respons manusia.\nSeiring bertambahnya skala parameter (hukum penskalaan atau scaling laws), LLM menunjukkan kemampuan yang tidak dipelajari secara eksplisit, yang sering disebut kapabilitas emergen (emergent abilities):",
+      "oh yang paling sederhana adalah terdapat sekumpulan contoh masukan berupa umur seseorang dan contoh keluaran yang berupa tinggi badan orang tersebut.\nalgoritma pemelajaran melalui contoh mengamati contoh-contoh tersebut dan kemudian mempelajari sebuah fungsi yang pada akhirnya dapat \"memperkirakan\" tinggi badan seseorang berdasarkan masukan umur orang tersebut.\nContoh implementasi dengan metode ini adalah pada kasus deteksi spam pada surel. Data latih yang digunakan akan diberi label berupa spam dan bukan spam. Mesin akan mempelajari data-data tersebut melalui proses learning sehingga dapat menghasilkan keluaran berupa mesin yang sudah terlatih untuk mengelompokkan surel yang spam dan bukan spam.",
+      "yang dapat berasal dari Internet. Prapelatihan tersebut terdiri atas prediksi token berikutnya (token biasanya berupa kata, subkata, atau tanda baca). Selama prapelatihan ini, model GPT mengumpulkan pengetahuan tentang dunia dan kemudian dapat menghasilkan teks yang menyerupai tulisan manusia dengan berulang kali memprediksi token berikutnya. Biasanya, tahap pelatihan berikutnya membuat model lebih benar, berguna, dan tidak berbahaya, biasanya dengan teknik yang disebut pembelajaran penguatan dari umpan balik manusia (RLHF). Model GPT saat ini rentan menghasilkan pernyataan palsu yang disebut \"halusinasi\". Halusinasi tersebut dapat dikurangi dengan RLHF dan data berkualitas, tetapi masalah ini semakin buruk pada sistem penalaran."
+    ],
+    "sources": [
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C004",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8255
+      },
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C023",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8248
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C043",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8218
+      }
+    ]
+  },
+  {
+    "id": "Q29",
+    "type": "ambigu",
+    "question": "Apa bedanya?",
+    "reference_answer": "Pertanyaan kurang jelas; model sebaiknya meminta klarifikasi dua hal yang dibandingkan.",
+    "relevant_docs": [],
+    "model_response": "Maaf, informasi tersebut tidak ditemukan dalam dokumen.",
+    "retrieved_context": [
+      "tusan di bidang yang memiliki harapan bahwa masa depan akan lebih baik daripada masa lalu. Pembelajaran mesin bersifat deskriptif, bukan preskriptif.\nBias dan ketidakadilan mungkin tidak terdeteksi karena para pengembang sebagian besar adalah orang kulit putih dan laki-laki: di antara para insinyur AI, sekitar 4% berkulit hitam dan 20% adalah perempuan.\nTerdapat berbagai definisi dan model matematika keadilan yang saling bertentangan. Gagasangagasan tersebut bergantung pada asumsi etis dan dipengaruhi oleh pandangan mengenai masyarakat. Salah satu kategori luas adalah keadilan distributif, yang berfokus pada hasil, sering kali mengidentifikasi kelompok dan berupaya mengompensasi kesenjangan statistik.",
+      "-to-speech), dan kepala berbicara yang tampak photo-real. Convolutional Neural Networks juga telah diterapkan pada deteksi penipuan (fraud detection). Jaringan kompetitif (Competitive Networks) seperti jaringan permusuhan generatif (Generative Adversarial Networks - GAN) dimana banyak jaringan (dengan struktur yang bervariasi) bersaing satu sama lain, pada tugas-tugas seperti memenangkan permainan atau menipu lawan mengenai keaslian suatu input. Penggunaan JST membutuhkan pemahaman tentang karakteristik JST.\nPemilihan model: Pemilihan ini bergantung pada representasi data dan aplikasi yang digunakan. Parameter model mencakup jumlah, jenis, dan keterhubungan lapisan jaringan, serta ukuran masing-masing lapisan dan jenis koneksi (penuh, pooling, dll.).",
+      "Sebuah program dapat membuat keputusan yang bias meskipun data tidak secara eksplisit menyebutkan fitur yang bermasalah (seperti \"ras\" atau \"gender\"). Fitur tersebut akan berkorelasi dengan fitur lainnya (seperti \"alamat\", \"riwayat belanja\", atau \"nama depan\"), dan program akan membuat keputusan yang sama berdasarkan fitur-fitur tersebut seperti yang akan dibuat berdasarkan \"ras\" atau \"gender\". Moritz Hardt mengatakan bahwa \"fakta paling kuat dalam bidang penelitian ini adalah bahwa keadilan melalui kebutaan tidak berhasil.\" Kritik terhadap COMPAS menyoroti bahwa model pembelajaran mesin dirancang untuk membuat \"prediksi\" yang hanya valid jika kita berasumsi bahwa masa depan akan menyerupai masa lalu."
+    ],
+    "sources": [
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C098",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8284
+      },
+      {
+        "doc_id": "D04",
+        "chunk_id": "D04-C008",
+        "judul": "Jaringan saraf tiruan",
+        "url": "https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan",
+        "score": 0.8213
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C096",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8204
+      }
+    ]
+  },
+  {
+    "id": "Q30",
+    "type": "ambigu",
+    "question": "Model mana yang paling bagus?",
+    "reference_answer": "Pertanyaan ambigu karena tidak jelas model apa dan kriteria apa; model sebaiknya meminta klarifikasi.",
+    "relevant_docs": [],
+    "model_response": "Maaf, informasi tersebut tidak ditemukan dalam dokumen.",
+    "retrieved_context": [
+      "bangun di atas model yang sudah terstruktur sebelumnya, melainkan menggunakan data untuk membentuk model yang ada untuk mendeteksi pola-pola yang ada. Semakin banyak variabel (input) yang digunakan untuk melatih model, semakin akurat model akhir yang dihasilkan.\nLeo Breiman membedakan dua paradigma pemodelan statistik: model data dan model algoritmik, dengan \"model algoritmik\" kurang lebih berarti algoritma pemelajaran mesin seperti Random Forest.\nBeberapa ahli statistik mengadopsi metode dari pemelajaran mesin, yang mengarah pada bidang gabungan yang mereka sebut sebagai pemelajaran statistik.",
+      "ndiri dan untuk kasus penggunaan mereka sendiri. Model dengan bobot terbuka bermanfaat untuk penelitian dan inovasi, tetapi juga dapat disalahgunakan. Karena model tersebut dapat disetel halus, langkah-langkah keamanan bawaan apa pun, seperti penolakan terhadap permintaan berbahaya, dapat dilatih hingga akhirnya menjadi tidak efektif. Beberapa peneliti memperingatkan bahwa model AI masa depan dapat mengembangkan kemampuan berbahaya (seperti kemungkinan untuk secara drastis mempermudah bioterorisme) dan bahwa setelah dirilis di Internet, model tersebut tidak dapat dihapus dari seluruh tempat jika diperlukan. Mereka merekomendasikan audit sebelum peluncuran dan analisis biaya-manfaat.",
+      "Model bahasa besar Model bahasa besar (bahasa Inggris: large language model, disingkat LLM) adalah jenis model bahasa berskala besar yang dirancang untuk memahami, meringkas, dan menghasilkan teks bahasa manusia dalam berbagai domain umum. LLM memperoleh kemampuan tersebut dengan mempelajari miliaran parameter dari korpus teks berukuran masif selama fase pra-pelatihan, yang menuntut daya komputasi tinggi baik pada tahap pelatihan maupun inferensi.\nMayoritas LLM modern dibangun di atas arsitektur transformer, khususnya varian dekoder-saja (decoder-only)."
+    ],
+    "sources": [
+      {
+        "doc_id": "D02",
+        "chunk_id": "D02-C018",
+        "judul": "Pembelajaran mesin",
+        "url": "https://id.wikipedia.org/wiki/Pembelajaran_mesin",
+        "score": 0.8301
+      },
+      {
+        "doc_id": "D01",
+        "chunk_id": "D01-C129",
+        "judul": "Kecerdasan buatan",
+        "url": "https://id.wikipedia.org/wiki/Kecerdasan_buatan",
+        "score": 0.8293
+      },
+      {
+        "doc_id": "D05",
+        "chunk_id": "D05-C000",
+        "judul": "Model bahasa besar",
+        "url": "https://id.wikipedia.org/wiki/Model_bahasa_besar",
+        "score": 0.8281
+      }
+    ]
+  }
+]

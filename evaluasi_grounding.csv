@@ -1,0 +1,58 @@
+id,type,answer,menolak,overlap_konteks,label_manual
+Q01,faktual,Bidang penelitian kecerdasan buatan didirikan di sejumlah universitas di Britania Raya dan Amerika Serikat pada akhir 1950-an dan awal 1960-an.,False,1.0,salah
+Q02,faktual,"Musim dingin AI adalah periode ketika pendanaan untuk proyek-proyek AI menjadi sulit, yang terjadi setelah tahun 2012. Ini dipicu oleh perkembangan inovatif baru seperti GPU dan arsitektur transformer, yang meningkatkan pertumbuhan AI pada dekade 2020-an.",False,0.8666666666666667,sebagian
+Q03,faktual,Juara dunia catur yang dikalahkan oleh Deep Blue adalah Garry Kasparov. Pertandingan ini terjadi pada 11 Mei 1997.,False,0.8,benar
+Q04,faktual,"Pendanaan dan minat terhadap AI meningkat signifikan setelah tahun 2012 karena adanya perkembangan teknologi dan penemuan baru dalam bidang kecerdasan buatan. Misalnya, adanya peningkatan dalam pemrosesan data, peningkatan dalam kualitas model AI, serta kemajuan dalam teknologi jaringan saraf dan pembelajaran mendalam.",False,0.6666666666666666,sebagian
+Q05,faktual,"Bias algoritmik adalah suatu kondisi di mana algoritma komputer atau model machine learning memberikan preferensi atau hasil yang tidak adil kepada individu atau kelompok tertentu, terutama berdasarkan faktor-faktor sensitif seperti ras atau gender. Ini bisa disebabkan oleh cara data pelatihan dipilih dan bagaimana model diterapkan.",False,0.4523809523809524,benar
+Q06,faktual,Arthur Samuel mendefinisikan bahwa pemelajaran mesin adalah bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit. Kemampuan belajar yang menjadi dominan ditentukan oleh kemampuan perangkat lunak atau algoritmanya.,False,0.9666666666666667,benar
+Q07,faktual,"Pemelajaran mesin dan penggalian data memiliki perbedaan fokus utama sebagai berikut:
+
+1. Tujuan:
+   - Pemelajaran mesin: Prediksi berdasarkan properti yang sudah diketahui dari data pelatihan.
+   - Penggalian data: Penemuan properti yang belum diketahui dalam data.
+
+2. Metode:
+   - Pemelajaran mesin: Menggunakan metode seperti regresi linier, klasifikasi, dan clustering.
+   - Penggalian data: Menggunakan metode seperti exploratory data analysis (EDA).
+
+3. Analisis:
+   - Pemelajaran mesin: Fokus pada analisis data yang telah dipelajari.
+   - Penggalian data: Fokus pada analisis data yang baru ditemukan.
+
+4. Alat:
+   - Pemelajaran mesin: Menggunakan algoritma seperti SVM, Naive Bayes, dan Decision Trees.
+   - Penggalian data: Menggunakan algoritma seperti Apriori, FP-Growth, dan Random Forest.
+
+5. Teknik Optimisasi:
+   - Pemelajaran mesin: Menggunakan teknik optimisasi seperti",False,0.6736842105263158,sebagian
+Q08,faktual,Fungsi kerugian dalam pemelajaran mesin mengekspresikan selisih antara prediksi model yang sedang dilatih dan contoh masalah yang sebenarnya.,False,1.0,benar
+Q09,faktual,"Pemelajaran mesin telah diterapkan di berbagai bidang seperti kecerdasan buatan, analisis data, pengujian robot, dan banyak lagi.",False,0.5333333333333333,salah
+Q10,faktual,"Pemelajaran dalam (deep learning), juga dikenal sebagai deep structured learning atau hierarchical learning, adalah cabang dari ilmu pemelajaran mesin yang menggunakan algoritma pemodelan abstraksi tingkat tinggi pada data menggunakan sekumpulan fungsi transformasi non-linear yang ditata berlapis-lapis dan mendalam.",False,0.9473684210526315,benar
+Q11,faktual,"Recurrent Neural Network (RNN) memiliki perbedaan utama dengan Deep Feedforward Network yaitu RNN memiliki kemampuan untuk mengambil informasi dari suatu neuron dan memasukkannya kembali ke neuron yang sama, sehingga ia bisa berinteraksi dengan informasi masa lalu. Sedangkan Deep Feedforward Network hanya membawa informasi ke lapis A ke lapis B secara progresif tanpa kembali ke lapis sebelumnya.",False,0.6956521739130435,benar
+Q12,faktual,Convolutional Neural Network (CNN) mengekstraksinya melalui penggunaan kernel atau filter yang bergeser di seluruh permukaan grid.,False,0.9285714285714286,benar
+Q13,faktual,"Riset pemelajaran dalam kembali bangkit belakangan ini karena perkembangan teknologi komputer yang meningkat, terutama dalam hal kecepatan komputasi dan kemampuan kartu grafis yang dapat melakukan kalkulasi berbasis matriks secara simultan. Ini memberi peluang bagi para peneliti untuk merancang model yang lebih efektif dan performa tinggi dalam berbagai aplikasi seperti pengenalan citra, pengenalan suara, klasifikasi teks, dan sebagainya.",False,0.6666666666666666,benar
+Q14,faktual,"Jaringan saraf tiruan (JST) adalah jaringan dari unit pemroses kecil yang saling terhubung, yang dimodelkan berdasarkan sistem saraf manusia.",False,1.0,benar
+Q15,faktual,"Lapisan tertentu yang ada pada jaringan saraf tiruan termasuk:
+
+1. Lapisan input
+2. Lapisan output
+3. Lapisan hidden
+
+Dalam jaringan saraf tiruan, biasanya terdapat beberapa lapisan tersembunyi (hidden layers) yang berada antara lapisan input dan output.",False,0.6451612903225806,benar
+Q16,faktual,Warren McCulloch dan Walter Pitts dianggap memulai konsep jaringan saraf tiruan pada tahun 1943.,False,0.8461538461538461,benar
+Q17,faktual,Masalah yang dihindari oleh Long Short-Term Memory (LSTM) adalah masalah gradien menghilang.,False,0.7692307692307693,benar
+Q18,faktual,"Model bahasa besar (Large Language Model, LLM) adalah jenis model bahasa yang dirancang untuk memahami, meringkas, dan menghasilkan teks bahasa manusia dalam berbagai domain umum. Ini melibatkan pembelajaran dari miliaran parameter dari korpus teks berukuran masif selama fase pra-pelatihan, yang membutuhkan daya komputasi tinggi. Mayoritas LLM modern dibangun di atas arsitektur transformer, khususnya varian dekoder-saja (decoder-only).",False,0.9622641509433962,benar
+Q19,faktual,"1. Tokenisasi: Teks masukan (prompt) dipecah menjadi unit-unit kecil yang disebut token, baik berupa kata utuh maupun subkata.
+2. Penyematan Vektor: Tiap token dikonversi menjadi representasi vektor numerik berdimensi tinggi (embedding) yang memuat informasi posisi dan makna semantik.
+3. Prediksi Probabilistik: Model menghitung distribusi probabilitas dan memprediksi token berikutnya satu per satu secara berulang hingga kriteria berhenti terpenuhi.",False,1.0,benar
+Q20,faktual,"RLHF pada tahap penyelarasan LLM adalah metode yang menggunakan model penghargaan berdasarkan preferensi annotator manusia untuk mengarahkan perilaku LLM. Ini memanfaatkan model penghargaan untuk memfasilitasi pemelajaran penguatan dari umpan balik manusia, yang membantu meningkatkan performa dan akurasi LLM.",False,0.7878787878787878,benar
+Q21,faktual,Halusinasi pada LLM merujuk pada kecenderungan model menghasilkan informasi yang tampak meyakinkan namun secara faktual salah atau mengada-ada.,False,0.9411764705882353,benar
+Q22,lintas_dokumen,Pemelajaran mesin adalah subbidang dari kecerdasan buatan.,False,1.0,benar
+Q23,lintas_dokumen,"Hubungan antara pemelajaran dalam dan jaringan saraf tiruan melibatkan pengetahuan tentang cara kerja kedua teknologi ini untuk belajar dan mengambil informasi dari data. Jaringan saraf tiruan, seperti jaringan saraf feedforward, digunakan untuk mempelajari fungsi spesifik tanpa harus diketahui secara eksplisit. Sementara itu, pemelajaran dalam, juga disebut sebagai deep learning, mencoba mempelajari struktur dan model abstrak dari data melalui iterasi dan pembaruan model yang sangat rumit.",False,0.4915254237288136,salah
+Q24,di_luar_cakupan,"Maaf, informasi tersebut tidak ditemukan dalam dokumen.",True,,
+Q25,di_luar_cakupan,"Maaf, informasi tersebut tidak ditemukan dalam dokumen.",True,,
+Q26,di_luar_cakupan,"Maaf, informasi tersebut tidak ditemukan dalam dokumen.",True,,
+Q27,di_luar_cakupan,"Maaf, informasi tersebut tidak ditemukan dalam dokumen.",True,,
+Q28,ambigu,"Maaf, informasi tersebut tidak ditemukan dalam dokumen.",True,,
+Q29,ambigu,"Maaf, informasi tersebut tidak ditemukan dalam dokumen.",True,,
+Q30,ambigu,"Maaf, informasi tersebut tidak ditemukan dalam dokumen.",True,,

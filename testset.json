@@ -1,0 +1,290 @@
+[
+  {
+    "id": "Q01",
+    "type": "faktual",
+    "question": "Kapan dan di mana bidang penelitian kecerdasan buatan didirikan?",
+    "reference_answer": "Bidang penelitian AI didirikan dalam sebuah lokakarya di Dartmouth College pada tahun 1956.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "evidence_keyword": "Dartmouth College pada tahun 1956"
+  },
+  {
+    "id": "Q02",
+    "type": "faktual",
+    "question": "Apa yang dimaksud dengan musim dingin AI?",
+    "reference_answer": "Musim dingin AI adalah periode kekecewaan dan berkurangnya pendanaan setelah masa optimisme, ketika memperoleh pendanaan untuk proyek AI menjadi sulit.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "evidence_keyword": "musim dingin AI"
+  },
+  {
+    "id": "Q03",
+    "type": "faktual",
+    "question": "Juara dunia catur siapa yang dikalahkan oleh Deep Blue dan kapan?",
+    "reference_answer": "Deep Blue mengalahkan juara dunia catur Garry Kasparov pada 11 Mei 1997.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "evidence_keyword": "Garry Kasparov"
+  },
+  {
+    "id": "Q04",
+    "type": "faktual",
+    "question": "Apa yang membuat pendanaan dan minat terhadap AI meningkat signifikan setelah tahun 2012?",
+    "reference_answer": "Unit pemrosesan grafis (GPU) mulai digunakan untuk mempercepat jaringan saraf, dan pembelajaran mendalam mengungguli teknik AI sebelumnya.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "evidence_keyword": "unit pemrosesan grafis (GPU)"
+  },
+  {
+    "id": "Q05",
+    "type": "faktual",
+    "question": "Apa itu bias algoritmik dan dari mana asalnya?",
+    "reference_answer": "Bias algoritmik terjadi ketika aplikasi pembelajaran mesin belajar dari data yang bias, sehingga dapat menyebabkan diskriminasi.",
+    "relevant_docs": [
+      "D01"
+    ],
+    "evidence_keyword": "bias algoritmik"
+  },
+  {
+    "id": "Q06",
+    "type": "faktual",
+    "question": "Bagaimana Arthur Samuel mendefinisikan pemelajaran mesin pada tahun 1959?",
+    "reference_answer": "Arthur Samuel mendefinisikan pemelajaran mesin sebagai bidang studi yang memberikan kemampuan untuk belajar tanpa diprogram secara eksplisit.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "evidence_keyword": "Arthur Samuel"
+  },
+  {
+    "id": "Q07",
+    "type": "faktual",
+    "question": "Apa perbedaan fokus antara pemelajaran mesin dan penggalian data?",
+    "reference_answer": "Pemelajaran mesin berfokus pada prediksi berdasarkan properti yang sudah diketahui dari data pelatihan, sedangkan penggalian data berfokus pada penemuan properti yang sebelumnya tidak diketahui dalam data.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "evidence_keyword": "penggalian data berfokus pada penemuan"
+  },
+  {
+    "id": "Q08",
+    "type": "faktual",
+    "question": "Apa yang diekspresikan oleh fungsi kerugian dalam pemelajaran mesin?",
+    "reference_answer": "Fungsi kerugian mengekspresikan selisih antara prediksi model yang sedang dilatih dan contoh masalah yang sebenarnya.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "evidence_keyword": "Fungsi kerugian mengekspresikan selisih"
+  },
+  {
+    "id": "Q09",
+    "type": "faktual",
+    "question": "Pemelajaran mesin telah diterapkan di bidang apa saja?",
+    "reference_answer": "Di antaranya model bahasa besar, visi komputer, pengenalan ucapan, penyaringan email, agrikultur, dan kedokteran.",
+    "relevant_docs": [
+      "D02"
+    ],
+    "evidence_keyword": "penyaringan email"
+  },
+  {
+    "id": "Q10",
+    "type": "faktual",
+    "question": "Apa itu pemelajaran dalam (deep learning)?",
+    "reference_answer": "Pemelajaran dalam adalah cabang dari pemelajaran mesin yang terdiri dari algoritma pemodelan abstraksi tingkat tinggi pada data menggunakan fungsi transformasi non-linear yang ditata berlapis-lapis.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "evidence_keyword": "deep structured learning"
+  },
+  {
+    "id": "Q11",
+    "type": "faktual",
+    "question": "Apa perbedaan Recurrent Neural Network (RNN) dengan Deep Feedforward Network?",
+    "reference_answer": "Pada RNN informasi dari suatu neuron dapat berputar kembali ke neuron yang sama, sedangkan Deep Feedforward Network hanya membawa informasi maju secara progresif tanpa kembali ke lapis sebelumnya.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "evidence_keyword": "informasi dari suatu neuron dapat berputar kembali"
+  },
+  {
+    "id": "Q12",
+    "type": "faktual",
+    "question": "Bagaimana Convolutional Neural Network (CNN) mengekstraksi fitur?",
+    "reference_answer": "CNN mengekstraksi fitur secara hierarkis menggunakan kernel atau filter yang bergeser di seluruh permukaan grid.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "evidence_keyword": "kernel atau filter yang bergeser"
+  },
+  {
+    "id": "Q13",
+    "type": "faktual",
+    "question": "Mengapa riset pemelajaran dalam kembali bangkit belakangan ini?",
+    "reference_answer": "Karena komputer yang semakin cepat dan kemampuan kartu grafis modern yang dapat melakukan kalkulasi berbasis matriks secara simultan.",
+    "relevant_docs": [
+      "D03"
+    ],
+    "evidence_keyword": "kartu grafis modern"
+  },
+  {
+    "id": "Q14",
+    "type": "faktual",
+    "question": "Apa itu jaringan saraf tiruan (JST) dan dimodelkan berdasarkan apa?",
+    "reference_answer": "JST adalah jaringan dari sekelompok unit pemroses kecil yang dimodelkan berdasarkan sistem saraf manusia.",
+    "relevant_docs": [
+      "D04"
+    ],
+    "evidence_keyword": "dimodelkan berdasarkan sistem saraf manusia"
+  },
+  {
+    "id": "Q15",
+    "type": "faktual",
+    "question": "Lapisan apa saja yang ada pada jaringan saraf tiruan?",
+    "reference_answer": "Tiga lapisan: lapis masukan (input layer), lapisan tersembunyi (hidden layer), dan lapisan luaran (output layer).",
+    "relevant_docs": [
+      "D04"
+    ],
+    "evidence_keyword": "Lapisan tersembunyi (hidden layer)"
+  },
+  {
+    "id": "Q16",
+    "type": "faktual",
+    "question": "Siapa yang dianggap memulai konsep jaringan saraf tiruan dan kapan?",
+    "reference_answer": "Warren McCulloch dan Walter Pitts melalui makalah mereka pada tahun 1943.",
+    "relevant_docs": [
+      "D04"
+    ],
+    "evidence_keyword": "Warren McCulloch dan Walter Pitts"
+  },
+  {
+    "id": "Q17",
+    "type": "faktual",
+    "question": "Masalah apa yang dihindari oleh Long Short-Term Memory (LSTM)?",
+    "reference_answer": "LSTM menghindari masalah gradien menghilang (vanishing gradient problem).",
+    "relevant_docs": [
+      "D04"
+    ],
+    "evidence_keyword": "vanishing gradient problem"
+  },
+  {
+    "id": "Q18",
+    "type": "faktual",
+    "question": "Apa itu model bahasa besar (LLM)?",
+    "reference_answer": "LLM adalah jenis model bahasa berskala besar yang dirancang untuk memahami, meringkas, dan menghasilkan teks bahasa manusia, dengan mempelajari miliaran parameter dari korpus teks berukuran masif.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "evidence_keyword": "large language model"
+  },
+  {
+    "id": "Q19",
+    "type": "faktual",
+    "question": "Apa saja tahapan dasar LLM sebagai model autoregresif dalam memproses teks?",
+    "reference_answer": "Tokenisasi, penyematan vektor (embedding), dan prediksi probabilistik token berikutnya secara berulang.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "evidence_keyword": "Penyematan Vektor"
+  },
+  {
+    "id": "Q20",
+    "type": "faktual",
+    "question": "Apa itu RLHF pada tahap penyelarasan LLM?",
+    "reference_answer": "RLHF (pemelajaran penguatan dari umpan balik manusia) memanfaatkan model penghargaan berdasarkan preferensi annotator manusia untuk mengarahkan perilaku LLM.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "evidence_keyword": "umpan balik manusia (RLHF)"
+  },
+  {
+    "id": "Q21",
+    "type": "faktual",
+    "question": "Apa yang dimaksud dengan halusinasi pada LLM?",
+    "reference_answer": "Halusinasi adalah kecenderungan model menghasilkan informasi yang tampak meyakinkan namun secara faktual salah atau mengada-ada.",
+    "relevant_docs": [
+      "D05"
+    ],
+    "evidence_keyword": "Halusinasi"
+  },
+  {
+    "id": "Q22",
+    "type": "lintas_dokumen",
+    "question": "Apa hubungan antara pemelajaran mesin dan kecerdasan buatan?",
+    "reference_answer": "Pemelajaran mesin adalah sub-bidang kecerdasan buatan yang mengembangkan algoritma yang dapat belajar dari data tanpa instruksi eksplisit.",
+    "relevant_docs": [
+      "D02",
+      "D01"
+    ],
+    "evidence_keyword": "sub-bidang kecerdasan buatan"
+  },
+  {
+    "id": "Q23",
+    "type": "lintas_dokumen",
+    "question": "Apa hubungan antara pemelajaran dalam dan jaringan saraf tiruan?",
+    "reference_answer": "Model pada pemelajaran dalam pada dasarnya dibangun berdasarkan jaringan saraf tiruan.",
+    "relevant_docs": [
+      "D03",
+      "D04"
+    ],
+    "evidence_keyword": "dibangun berdasarkan jaringan saraf tiruan"
+  },
+  {
+    "id": "Q24",
+    "type": "di_luar_cakupan",
+    "question": "Siapa presiden pertama Indonesia?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "evidence_keyword": ""
+  },
+  {
+    "id": "Q25",
+    "type": "di_luar_cakupan",
+    "question": "Berapa jumlah parameter model GPT-4?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "evidence_keyword": ""
+  },
+  {
+    "id": "Q26",
+    "type": "di_luar_cakupan",
+    "question": "Bagaimana cara menginstal TensorFlow di Windows?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "evidence_keyword": ""
+  },
+  {
+    "id": "Q27",
+    "type": "di_luar_cakupan",
+    "question": "Bagaimana resep nasi goreng yang enak?",
+    "reference_answer": "Informasi tersebut tidak ditemukan dalam dokumen.",
+    "relevant_docs": [],
+    "evidence_keyword": ""
+  },
+  {
+    "id": "Q28",
+    "type": "ambigu",
+    "question": "Jelaskan itu lebih lanjut.",
+    "reference_answer": "Pertanyaan kurang jelas; model sebaiknya meminta klarifikasi topik yang dimaksud.",
+    "relevant_docs": [],
+    "evidence_keyword": ""
+  },
+  {
+    "id": "Q29",
+    "type": "ambigu",
+    "question": "Apa bedanya?",
+    "reference_answer": "Pertanyaan kurang jelas; model sebaiknya meminta klarifikasi dua hal yang dibandingkan.",
+    "relevant_docs": [],
+    "evidence_keyword": ""
+  },
+  {
+    "id": "Q30",
+    "type": "ambigu",
+    "question": "Model mana yang paling bagus?",
+    "reference_answer": "Pertanyaan ambigu karena tidak jelas model apa dan kriteria apa; model sebaiknya meminta klarifikasi.",
+    "relevant_docs": [],
+    "evidence_keyword": ""
+  }
+]
