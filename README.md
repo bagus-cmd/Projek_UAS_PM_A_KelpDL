@@ -42,7 +42,7 @@ README.md
 ## Fitur
 
 - Retrieval lintas dokumen: dari 10 kandidat, chunk terbaik tiap dokumen yang skornya berselisih ≤0,05 dari skor tertinggi diprioritaskan, agar artikel besar tidak menguasai semua slot k=3.
-- Chat multi-turn (riwayat di `st.session_state`, pertanyaan lanjutan pendek digabung dengan pertanyaan sebelumnya untuk retrieval).
+- Chat multi-turn: riwayat disimpan di `st.session_state`, dan pertanyaan lanjutan (mis. "Kapan bidang ini didirikan?") ditulis ulang oleh LLM menjadi pertanyaan mandiri sebelum retrieval. Pertanyaan hasil tulis ulang ditampilkan di atas jawaban.
 - Sumber ditampilkan di bawah setiap jawaban (judul, URL, skor, potongan chunk).
 - Penolakan pertanyaan di luar cakupan korpus (lewat prompt).
 - Permintaan klarifikasi untuk pertanyaan yang terlalu pendek atau ambigu.
