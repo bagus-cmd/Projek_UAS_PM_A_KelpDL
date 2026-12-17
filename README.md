@@ -1,16 +1,8 @@
 # Projek UAS PM_A_KelpDL - Chatbot RAG Multi-turn
-
-Chatbot tanya jawab berbahasa Indonesia berbasis **Retrieval-Augmented Generation (RAG)**. Jawaban hanya disusun dari korpus dokumen, disertai sumber (judul, URL, potongan chunk), dan mendukung percakapan multi-turn.
-
 - **Demo (Streamlit):** https://projek-uaspmakelpdl-lgbgyczgm7zkztfjygd9ir.streamlit.app/
 - **Repo:** https://github.com/bagus-cmd/Projek-_UAS_PM_A_KelpDL
 
 ## Arsitektur
-
-```
-Pertanyaan -> (query: ...) multilingual-e5-small -> FAISS top-3 chunk
-           -> prompt + konteks (maks 1500 token) + riwayat chat -> Gemini API -> jawaban + sumber
-```
 
 | Komponen | Detail |
 |---|---|
@@ -22,8 +14,6 @@ Pertanyaan -> (query: ...) multilingual-e5-small -> FAISS top-3 chunk
 | Retrieval | k = 3, dengan diversifikasi dokumen (chunk terbaik dari dokumen lain yang skornya dekat ikut diambil) |
 | Generator | Gemini API (API key lewat Streamlit Secrets) |
 | UI | Streamlit (`st.chat_input`, `st.chat_message`, `st.session_state`) |
-
-Catatan: di notebook, generate memakai LLM lokal `Qwen/Qwen2.5-1.5B-Instruct`. Untuk aplikasi di Streamlit Cloud diganti Gemini API karena model lokal terlalu berat (tanpa GPU, RAM terbatas, ±4 menit per pertanyaan di CPU). Bagian retrieval identik dengan notebook.
 
 ## Struktur repo
 
