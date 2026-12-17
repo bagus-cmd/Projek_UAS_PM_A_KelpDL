@@ -1,0 +1,10 @@
+Projek_UAS_PM_A_KelpDL - Chatbot RAG Multi-turn
+
+Link GitHub:
+https://github.com/bagus-cmd/Projek_UAS_PM_A_KelpDL/tree/main/korpus
+
+Link Dataset (korpus 5 artikel Wikipedia Indonesia + sumber.csv):
+https://github.com/bagus-cmd/Projek-_UAS_PM_A_KelpDL/tree/main/korpus
+
+Link Streamlit:
+https://projekuaspmakelpdl-mnopwzacstdcqyamaw2oqw.streamlit.app/
