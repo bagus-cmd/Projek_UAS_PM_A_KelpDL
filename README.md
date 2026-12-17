@@ -19,7 +19,7 @@ Pertanyaan -> (query: ...) multilingual-e5-small -> FAISS top-3 chunk
 | Chunking | 800 karakter, overlap 150 (263 chunk) |
 | Embedding | `intfloat/multilingual-e5-small` (prefix `query:` / `passage:`) |
 | Vector store | FAISS (`faiss_index.bin`) |
-| Retrieval | k = 3 |
+| Retrieval | k = 3, dengan diversifikasi dokumen (chunk terbaik dari dokumen lain yang skornya dekat ikut diambil) |
 | Generator | Gemini API (API key lewat Streamlit Secrets) |
 | UI | Streamlit (`st.chat_input`, `st.chat_message`, `st.session_state`) |
 
@@ -41,6 +41,7 @@ README.md
 
 ## Fitur
 
+- Retrieval lintas dokumen: dari 10 kandidat, chunk terbaik tiap dokumen yang skornya berselisih ≤0,05 dari skor tertinggi diprioritaskan, agar artikel besar tidak menguasai semua slot k=3.
 - Chat multi-turn (riwayat di `st.session_state`, pertanyaan lanjutan pendek digabung dengan pertanyaan sebelumnya untuk retrieval).
 - Sumber ditampilkan di bawah setiap jawaban (judul, URL, skor, potongan chunk).
 - Penolakan pertanyaan di luar cakupan korpus (lewat prompt).
