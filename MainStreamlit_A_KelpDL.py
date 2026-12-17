@@ -5,7 +5,8 @@ Chatbot RAG multi-turn (Kelompok A - KelpDL)
 Pipeline retrieval sama persis dengan notebook:
   chunking 800/150 (pecah_teks), multilingual-e5-small + FAISS (cosine), k=3,
   batas konteks 1500 token, SYSTEM_PROMPT dan format prompt yang sama.
-Tambahan di aplikasi: diversifikasi dokumen pada top-k (retrieve_diverse) untuk pertanyaan lintas dokumen.
+Tambahan di aplikasi: diversifikasi dokumen pada top-k (retrieve_diverse) dan penulisan ulang
+pertanyaan lanjutan menjadi pertanyaan mandiri (rewrite_question) untuk percakapan multi-turn.
 Bagian generate memakai Gemini API (API key lewat Streamlit Secrets), karena LLM lokal
 Qwen2.5-1.5B-Instruct terlalu berat untuk Streamlit Cloud (tanpa GPU, RAM kecil).
 """
@@ -233,6 +234,36 @@ def format_history(messages):
     return "RIWAYAT PERCAKAPAN:\n" + "\n".join(lines) + "\n\n"
 
 
+def rewrite_question(question, messages):
+    """Ubah pertanyaan lanjutan (mis. 'Kapan bidang ini didirikan?') menjadi pertanyaan mandiri
+    memakai riwayat percakapan, supaya retrieval dan jawaban memakai topik yang benar."""
+    history = format_history(messages)
+    if not history:
+        return question
+    client, model_name = get_llm()
+    if client is None:
+        return retrieval_query(question, messages)
+    from google.genai import types
+
+    prompt = (
+        f"{history}PERTANYAAN LANJUTAN: {question}\n\n"
+        "Tulis ulang pertanyaan lanjutan di atas menjadi satu pertanyaan mandiri dalam bahasa Indonesia "
+        "yang lengkap, dengan menyebut topik yang dimaksud dari riwayat percakapan. "
+        "Jika pertanyaan sudah jelas dan berdiri sendiri, tulis ulang apa adanya. "
+        "Jawab hanya dengan satu kalimat pertanyaan, tanpa penjelasan."
+    )
+    try:
+        resp = client.models.generate_content(
+            model=model_name,
+            contents=prompt,
+            config=types.GenerateContentConfig(temperature=0.0, max_output_tokens=100),
+        )
+        hasil = (resp.text or "").strip().split("\n")[0].strip().strip('"').strip()
+        return hasil or retrieval_query(question, messages)
+    except Exception:  # noqa: BLE001
+        return retrieval_query(question, messages)
+
+
 def generate_answer(question, konteks, history):
     client, model_name = get_llm()
     if client is None:
@@ -295,6 +326,8 @@ if "messages" not in st.session_state:
 
 for m in st.session_state.messages:
     with st.chat_message(m["role"]):
+        if m.get("standalone"):
+            st.caption(f"🔎 Pertanyaan dipahami sebagai: {m['standalone']}")
         st.markdown(m["content"])
         if m.get("sources"):
             show_sources(m["sources"])
@@ -308,18 +341,22 @@ if question:
 
     with st.chat_message("assistant"):
         if needs_clarification(question, has_history=bool(history_before)):
-            answer, sources, clarify = CLARIFY_MESSAGE, [], True
+            answer, sources, clarify, standalone = CLARIFY_MESSAGE, [], True, question
             st.markdown(answer)
         else:
             with st.spinner("Mencari dokumen dan menyusun jawaban..."):
-                sources = retrieve_diverse(retrieval_query(question, history_before), embedder, index, chunks)
+                standalone = rewrite_question(question, history_before)
+                sources = retrieve_diverse(standalone, embedder, index, chunks)
                 konteks = susun_konteks(sources, embedder.tokenizer)
-                answer = generate_answer(question, konteks, format_history(history_before))
+                answer = generate_answer(standalone, konteks, format_history(history_before))
                 clarify = False
+            if standalone.strip().lower() != question.strip().lower():
+                st.caption(f"🔎 Pertanyaan dipahami sebagai: {standalone}")
             st.markdown(answer)
             if sources:
                 show_sources(sources)
 
     st.session_state.messages.append(
-        {"role": "assistant", "content": answer, "sources": sources, "clarify": clarify}
+        {"role": "assistant", "content": answer, "sources": sources, "clarify": clarify,
+         "standalone": None if clarify or standalone.strip().lower() == question.strip().lower() else standalone}
     )
