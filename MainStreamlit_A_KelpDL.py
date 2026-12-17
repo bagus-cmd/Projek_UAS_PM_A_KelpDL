@@ -5,6 +5,7 @@ Chatbot RAG multi-turn (Kelompok A - KelpDL)
 Pipeline retrieval sama persis dengan notebook:
   chunking 800/150 (pecah_teks), multilingual-e5-small + FAISS (cosine), k=3,
   batas konteks 1500 token, SYSTEM_PROMPT dan format prompt yang sama.
+Tambahan di aplikasi: diversifikasi dokumen pada top-k (retrieve_diverse) untuk pertanyaan lintas dokumen.
 Bagian generate memakai Gemini API (API key lewat Streamlit Secrets), karena LLM lokal
 Qwen2.5-1.5B-Instruct terlalu berat untuk Streamlit Cloud (tanpa GPU, RAM kecil).
 """
@@ -29,6 +30,8 @@ EMB_NAME = "intfloat/multilingual-e5-small"
 CHUNK_SIZE = 800
 CHUNK_OVERLAP = 150
 TOP_K = 3
+POOL_K = 10            # kandidat awal sebelum diversifikasi dokumen
+DIVERSITY_MARGIN = 0.05  # dokumen lain ikut diambil jika skornya dekat dengan skor tertinggi
 MAX_CONTEXT_TOKENS = 1500
 HISTORY_TURNS = 3  # jumlah giliran chat terakhir yang ikut dikirim ke LLM
 
@@ -169,6 +172,29 @@ def retrieve(query, embedder, index, chunks, k=TOP_K):
     return [{**chunks[int(i)], "score": float(s)} for s, i in zip(skor[0], idx[0]) if i >= 0]
 
 
+def retrieve_diverse(query, embedder, index, chunks, k=TOP_K, pool=POOL_K, margin=DIVERSITY_MARGIN):
+    """Tetap k chunk, tetapi chunk terbaik dari tiap dokumen yang skornya dekat dengan skor tertinggi
+    diprioritaskan. Berguna untuk pertanyaan lintas dokumen, karena satu artikel besar
+    (Kecerdasan buatan, 70% chunk) bisa memenuhi semua slot top-k."""
+    kandidat = retrieve(query, embedder, index, chunks, k=pool)
+    if not kandidat:
+        return []
+    batas = kandidat[0]["score"] - margin
+    terpilih, dokumen = [], set()
+    for c in kandidat:  # tahap 1: chunk terbaik per dokumen yang skornya dekat dengan yang teratas
+        if c["doc_id"] not in dokumen and c["score"] >= batas:
+            terpilih.append(c)
+            dokumen.add(c["doc_id"])
+        if len(terpilih) == k:
+            break
+    for c in kandidat:  # tahap 2: isi slot sisa berdasarkan skor
+        if len(terpilih) >= k:
+            break
+        if c not in terpilih:
+            terpilih.append(c)
+    return sorted(terpilih, key=lambda c: -c["score"])
+
+
 def susun_konteks(hasil, tokenizer, max_tokens=MAX_CONTEXT_TOKENS):
     """Gabungkan chunk bernomor, berhenti bila melewati batas token konteks."""
     blok, total = [], 0
@@ -286,7 +312,7 @@ if question:
             st.markdown(answer)
         else:
             with st.spinner("Mencari dokumen dan menyusun jawaban..."):
-                sources = retrieve(retrieval_query(question, history_before), embedder, index, chunks)
+                sources = retrieve_diverse(retrieval_query(question, history_before), embedder, index, chunks)
                 konteks = susun_konteks(sources, embedder.tokenizer)
                 answer = generate_answer(question, konteks, format_history(history_before))
                 clarify = False
