@@ -1,14 +1,6 @@
 """
 MainStreamlit_A_KelpDL.py
 Chatbot RAG multi-turn (Kelompok A - KelpDL)
-
-Pipeline retrieval sama persis dengan notebook:
-  chunking 800/150 (pecah_teks), multilingual-e5-small + FAISS (cosine), k=3,
-  batas konteks 1500 token, SYSTEM_PROMPT dan format prompt yang sama.
-Tambahan di aplikasi: diversifikasi dokumen pada top-k (retrieve_diverse) dan penulisan ulang
-pertanyaan lanjutan menjadi pertanyaan mandiri (rewrite_question) untuk percakapan multi-turn.
-Bagian generate memakai Gemini API (API key lewat Streamlit Secrets), karena LLM lokal
-Qwen2.5-1.5B-Instruct terlalu berat untuk Streamlit Cloud (tanpa GPU, RAM kecil).
 """
 
 import json
@@ -20,9 +12,6 @@ import faiss
 import streamlit as st
 from sentence_transformers import SentenceTransformer
 
-# ----------------------------------------------------------------------------
-# Konfigurasi (sama dengan notebook)
-# ----------------------------------------------------------------------------
 BASE_DIR = Path(__file__).parent
 DOCS_PATH = BASE_DIR / "docs_clean.json"
 INDEX_PATH = BASE_DIR / "faiss_index.bin"
@@ -31,12 +20,12 @@ EMB_NAME = "intfloat/multilingual-e5-small"
 CHUNK_SIZE = 800
 CHUNK_OVERLAP = 150
 TOP_K = 3
-POOL_K = 10            # kandidat awal sebelum diversifikasi dokumen
-DIVERSITY_MARGIN = 0.05  # dokumen lain ikut diambil jika skornya dekat dengan skor tertinggi
+POOL_K = 10            
+DIVERSITY_MARGIN = 0.05  
 MAX_CONTEXT_TOKENS = 1500
-HISTORY_TURNS = 3  # jumlah giliran chat terakhir yang ikut dikirim ke LLM
+HISTORY_TURNS = 3
 
-DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"  # bisa diganti lewat secret GEMINI_MODEL
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 SYSTEM_PROMPT = (
     "Kamu adalah asisten yang menjawab pertanyaan dalam bahasa Indonesia HANYA berdasarkan KONTEKS yang diberikan. "
@@ -57,10 +46,6 @@ STOPWORDS = {
     "tentang", "bisa", "boleh", "coba", "lagi", "kok", "nih", "deh",
 }
 
-
-# ----------------------------------------------------------------------------
-# Chunking (salinan dari notebook)
-# ----------------------------------------------------------------------------
 def pecah_teks(teks, ukuran=CHUNK_SIZE, overlap=CHUNK_OVERLAP):
     """Pecah teks menjadi chunk ~'ukuran' karakter dengan 'overlap', memotong di batas kalimat/spasi."""
     hasil, mulai, n = [], 0, len(teks)
@@ -114,10 +99,6 @@ def _normalize_docs(raw):
         })
     return docs
 
-
-# ----------------------------------------------------------------------------
-# Loader data & model (sekali saja, di-cache)
-# ----------------------------------------------------------------------------
 @st.cache_resource(show_spinner="Memuat model embedding dan indeks FAISS...")
 def load_resources():
     with open(DOCS_PATH, "r", encoding="utf-8") as f:
@@ -162,10 +143,6 @@ def get_llm():
         model_name = os.environ.get("GEMINI_MODEL", DEFAULT_GEMINI_MODEL)
     return genai.Client(api_key=key), model_name
 
-
-# ----------------------------------------------------------------------------
-# RAG
-# ----------------------------------------------------------------------------
 def retrieve(query, embedder, index, chunks, k=TOP_K):
     """Kembalikan k chunk paling mirip beserta skor dan metadata sumbernya."""
     q = embedder.encode(["query: " + query], normalize_embeddings=True).astype("float32")
@@ -182,13 +159,13 @@ def retrieve_diverse(query, embedder, index, chunks, k=TOP_K, pool=POOL_K, margi
         return []
     batas = kandidat[0]["score"] - margin
     terpilih, dokumen = [], set()
-    for c in kandidat:  # tahap 1: chunk terbaik per dokumen yang skornya dekat dengan yang teratas
+    for c in kandidat:  
         if c["doc_id"] not in dokumen and c["score"] >= batas:
             terpilih.append(c)
             dokumen.add(c["doc_id"])
         if len(terpilih) == k:
             break
-    for c in kandidat:  # tahap 2: isi slot sisa berdasarkan skor
+    for c in kandidat:  
         if len(terpilih) >= k:
             break
         if c not in terpilih:
@@ -283,10 +260,6 @@ def generate_answer(question, konteks, history):
     except Exception as e:  # noqa: BLE001
         return f"Gagal memanggil Gemini API: {e}"
 
-
-# ----------------------------------------------------------------------------
-# UI
-# ----------------------------------------------------------------------------
 st.set_page_config(page_title="Chatbot RAG KelpDL", page_icon="💬", layout="centered")
 st.title("💬 Chatbot RAG - KelpDL")
 st.caption("Tanya jawab berbasis 5 artikel Wikipedia Indonesia (CC BY-SA). Jawaban hanya dari korpus.")
