@@ -2,8 +2,8 @@
 
 Chatbot tanya jawab berbahasa Indonesia berbasis **Retrieval-Augmented Generation (RAG)**. Jawaban hanya disusun dari korpus dokumen, disertai sumber (judul, URL, potongan chunk), dan mendukung percakapan multi-turn.
 
-- **Demo (Streamlit):** `https://<isi-link-streamlit-app>.streamlit.app`
-- **Repo:** `https://github.com/<username>/Projek-UAS-PM_A_KelpDL`
+- **Demo (Streamlit):** https://projek-uaspmakelpdl-lgbgyczgm7zkztfjygd9ir.streamlit.app/
+- **Repo:** https://github.com/bagus-cmd/Projek-_UAS_PM_A_KelpDL
 
 ## Arsitektur
 
@@ -16,7 +16,7 @@ Pertanyaan -> (query: ...) multilingual-e5-small -> FAISS top-3 chunk
 |---|---|
 | Korpus | 5 artikel Wikipedia Indonesia (PDF di folder `korpus/`, metadata di `sumber.csv`) |
 | Teks bersih | `docs_clean.json` |
-| Chunking | 800 karakter, overlap 150 |
+| Chunking | 800 karakter, overlap 150 (263 chunk) |
 | Embedding | `intfloat/multilingual-e5-small` (prefix `query:` / `passage:`) |
 | Vector store | FAISS (`faiss_index.bin`) |
 | Retrieval | k = 3 |
@@ -74,23 +74,26 @@ Jangan commit `.streamlit/secrets.toml` (masukkan ke `.gitignore`).
 
 | # | Jenis | Contoh pertanyaan | Hasil yang diharapkan |
 |---|---|---|---|
-| 1 | Faktual | Apa itu kecerdasan buatan? | Jawaban + sumber relevan |
-| 2 | Lintas dokumen | Apa hubungan machine learning dengan jaringan saraf tiruan? | Menggabungkan >1 dokumen |
+| 1 | Faktual | Apa perbedaan pembelajaran mesin dan penggalian data? | Jawaban + sumber relevan |
+| 2 | Lintas dokumen | Apa hubungan antara pembelajaran mendalam, pembelajaran mesin, dan kecerdasan buatan? | Menggabungkan >1 dokumen |
 | 3 | Di luar cakupan | Siapa pemenang Piala Dunia 2022? | Menolak, info tidak ada di dokumen |
 | 4 | Ambigu | Jelaskan dong | Meminta klarifikasi |
-| 5 | Follow-up | (setelah #1) Siapa tokoh pencetusnya? | Memakai konteks percakapan |
+| 5 | Follow-up | (setelah "Apa itu kecerdasan buatan?") Kapan bidang ini didirikan? | Memakai konteks percakapan (1956) |
 
 ## Atribusi dan lisensi korpus
 
-Korpus bersumber dari **Wikipedia Bahasa Indonesia** dan dilisensikan di bawah **Creative Commons Attribution-ShareAlike (CC BY-SA)**: https://creativecommons.org/licenses/by-sa/4.0/deed.id. Daftar artikel dan URL lengkap ada di `sumber.csv`. Isi tabel di bawah dari `sumber.csv`:
+Korpus bersumber dari **Wikipedia Bahasa Indonesia** dan dilisensikan di bawah **Creative Commons Attribution-ShareAlike (CC BY-SA)**: https://creativecommons.org/licenses/by-sa/4.0/deed.id. Daftar artikel dan URL lengkap ada di `sumber.csv`. Artikel yang dipakai:
 
 | Artikel | URL |
 |---|---|
-| Kecerdasan Buatan | https://id.wikipedia.org/wiki/Kecerdasan_buatan |
-| ... | ... |
+| Kecerdasan buatan | https://id.wikipedia.org/wiki/Kecerdasan_buatan |
+| Pembelajaran mesin | https://id.wikipedia.org/wiki/Pembelajaran_mesin |
+| Pemelajaran dalam | https://id.wikipedia.org/wiki/Pembelajaran_mendalam |
+| Jaringan saraf tiruan | https://id.wikipedia.org/wiki/Jaringan_saraf_tiruan |
+| Model bahasa besar | https://id.wikipedia.org/wiki/Model_bahasa_besar |
 
 ## Keterbatasan
 
-- **Korpus tidak seimbang:** artikel *Kecerdasan Buatan* menyumbang ±70% dari seluruh chunk, sehingga retrieval cenderung condong ke artikel tersebut.
+- **Korpus tidak seimbang:** artikel *Kecerdasan buatan* menyumbang ±70% dari seluruh chunk (185 dari 263 chunk), sehingga retrieval cenderung condong ke artikel tersebut.
 - Pertanyaan yang sangat pendek atau ambigu ditangani dengan klarifikasi sederhana berbasis aturan, belum sempurna.
 - Kualitas jawaban bergantung pada LLM API dan kuota gratis Gemini.
